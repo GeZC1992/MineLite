@@ -1,0 +1,1 @@
+75d221e89a07e2e67657a1b85ef38f349ac9cb5df91261f80b92e99e94b2b603  MineLite-v0.6.4-windows-x64.zip
