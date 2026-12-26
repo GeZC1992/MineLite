@@ -1,0 +1,717 @@
+[
+  {
+    "slug": "tenrai-wallet-0-1-8",
+    "tag": "TRAI",
+    "kind": "network",
+    "daily": true,
+    "date": "2026-12-24",
+    "posted": "2026-12-24",
+    "to": "trai/",
+    "sources": [
+      [
+        "Tenrai Wallet 0.1.8",
+        "https://github.com/Tenrai-Technologies-Official/tenrai-gui-wallet/releases/tag/mainnet-20261223-wallet-0.1.8"
+      ],
+      [
+        "Tenrai · Pool mining",
+        "https://docs.tenrai-technologies.org/use/mining/pool-mining/"
+      ]
+    ],
+    "body": {
+      "zh": [
+        [
+          "离开电脑前，还要等钱包同步完吗？",
+          "如果矿机和桌面钱包都在同一台电脑上运行，你可能遇到过这种情况。显卡还在稳定提交份额，钱包刚打开，正在追赶链上进度，这时又要暂时离开座位。Tenrai 在北京时间 12 月 24 日发布的主网钱包 0.1.8，改进了这段等待期间的锁定体验。",
+          "根据官方发布说明，即使钱包仍在加载或同步，执行锁定也会立即隐藏钱包界面并停止进行中的请求。若还有保存操作没有完成，钱包会在写入完成后清除内存中的密钥。界面隐藏和写入结束是两个时点，不能仅看窗口消失就判断磁盘写入已经完成。"
+        ],
+        [
+          "遇到异常数据，钱包会怎样处理",
+          "钱包核心 WASM 使用节点发布源代码 6bc3db9cf0 构建，并带上相应加固。服务器发来的畸形 UTXO 证明会被拒绝，而不是让钱包核心停止。ENTER 帧会在读取前按所属配置档的大小限制检查，多签包若某个输入的签名数超过阈值也会被拒绝。",
+          "一个直观的区别是，钱包可以拒绝一份有问题的证明，而不必让整个钱包核心停下来。如果同一项校验持续报错，先记录出现的时间、钱包版本和错误类型，排查节点或数据来源。调高显卡功耗对这类校验没有帮助。"
+        ],
+        [
+          "报错次数变少，连接恢复了吗？",
+          "不一定。过去服务器不可达、响应太慢、繁忙或限制请求时，钱包可能在每次重试时重复提示。新版在追赶区块进度期间遇到这些情况，会把重试间隔逐步拉长，并减少重复提示。",
+          "例如，刚启动钱包时出现了一次网络错误，随后页面安静下来。此时可以看同步进度是否继续前进。如果钱包仍停在原处，即使没有新弹窗，也不能据此判断已经连上了服务器。"
+        ],
+        [
+          "矿池有份额，钱包却没有变化",
+          "先把问题分成两步。到矿池页面确认矿工名、最后提交时间和付款记录。如果只有份额增长，还没有发出付款，钱包里就没有对应的新交易可查。若矿池已经给出了交易记录，再核对收款地址和钱包同步进度。",
+          "官方说明这版钱包仍兼容当前和较早的节点，原有钱包文件、密钥与设置维持不变。使用 MineLite-TRAI 的用户应分别核对钱包和矿工的版本。0.1.8 是 Tenrai 钱包的版本号，这次更新没有公布新的显卡算力成绩。"
+        ]
+      ],
+      "en": [
+        [
+          "Can you lock the wallet before sync finishes?",
+          "Imagine the wallet has just opened on the same PC that runs your miner. The GPU is submitting shares and the wallet is still catching up when you need to leave the desk. Tenrai’s mainnet wallet release on December 24 in Beijing changes what happens when you lock it during that wait.",
+          "The project says that locking hides the interface immediately, even during loading or sync, and stops requests in flight. If a save is pending, the wallet clears keys from memory after the write finishes. The interface disappearing and the final write completing are separate events."
+        ],
+        [
+          "What happens to invalid server data?",
+          "The WASM wallet core is built from node release source 6bc3db9cf0 and carries its hardening. A malformed UTXO proof from a server is refused instead of stopping the wallet core. ENTER frames are checked against their profile size limits before being read, and a multisig package is refused when one input has more signatures than its threshold.",
+          "One practical difference is that a bad proof can be rejected without taking down the wallet core. If the same validation error keeps appearing, note the time, wallet version and error type. That information helps narrow down a node or data issue. Raising GPU power will not repair an invalid proof."
+        ],
+        [
+          "Does a quieter wallet mean the connection recovered?",
+          "Not necessarily. A slow, unreachable, overloaded or rate-limiting server could trigger a repeated message on every attempt. During catch-up, version 0.1.8 increases the delay between retries and suppresses repeated notices.",
+          "For example, you might see one network error immediately after opening the wallet, followed by silence. Check whether sync progress has started moving again. If it is stuck, the lack of a second popup tells you very little about the connection."
+        ],
+        [
+          "Shares are visible but the wallet has not changed",
+          "Start at the pool. Check your worker, the last submission time and the payment record. If only the share count has increased and the pool has not sent a payment, there is no corresponding wallet transaction to find. If the pool lists a transaction, compare its receiving address and the wallet’s sync progress.",
+          "The project reports compatibility with current and earlier nodes. Existing wallet files, keys and settings stay in place. Check wallet and miner versions separately when using MineLite-TRAI. Version 0.1.8 belongs to Tenrai Wallet, and this release provides no new GPU performance figures."
+        ]
+      ]
+    },
+    "zh": [
+      "Tenrai 钱包 0.1.8 更新，同步中也能立即锁定",
+      "网络繁忙时，钱包会逐步延长重试间隔。对一边挖矿一边查看到账记录的用户，先分清钱包同步和矿池记账。",
+      "查看 TRAI 使用指南"
+    ],
+    "en": [
+      "Tenrai Wallet 0.1.8 can lock while sync is still running",
+      "The wallet now waits longer between retries when a server is busy. Here’s how to distinguish wallet sync delays from pool accounting.",
+      "Open the TRAI guide"
+    ]
+  },
+  {
+    "slug": "powmachina-1-0-5",
+    "tag": "POWM",
+    "kind": "network",
+    "sources": [
+      [
+        "PowMachina v1.0.5",
+        "https://github.com/powmachina/powmachina/releases/tag/v1.0.5"
+      ],
+      [
+        "PowMachina · Sharepool payouts",
+        "https://powmachina.com/docs/payouts/"
+      ]
+    ],
+    "to": "powm/",
+    "date": "2026-12-23",
+    "zh": [
+      "PowMachina 1.0.5 发布，谁需要尽快升级？",
+      "这次安全更新也涉及桌面钱包内置的节点。仅连接 Stratum 服务器的矿工可以稍后升级。",
+      "查看 POWM 矿工指南"
+    ],
+    "en": [
+      "PowMachina 1.0.5: who needs to update first?",
+      "The desktop wallet runs its own node, so it needs the security update too. Miners who only connect to a pool have a different priority.",
+      "Open the POWM guide"
+    ],
+    "body": {
+      "zh": [
+        [
+          "只开桌面钱包，为什么也要更新？",
+          "假设你有两台电脑。一台装着 A770，全天连接公共 Stratum 服务器，另一台平时只开钱包查余额。看到 PowMachina 1.0.5 的安全公告，许多人会先去检查矿机。按这次更新的范围，反而应该先打开第二台电脑。",
+          "12 月 23 日，PowMachina 发布主网版本 1.0.5，修复涉及节点、Stratum 服务和钱包的问题。桌面钱包本身会启动一个节点，即便你从未手动运行过节点命令，也在这次优先升级的范围内。",
+          "官方建议在北京时间 12 月 25 日早上 8 点前完成相关更新，换算自公告中的 12 月 24 日 UTC 日终。这是维护建议的时间点。1.0.4 和 1.0.5 仍然遵循同一套区块有效性规则，矿工不需要在某个区块高度统一切换算法。"
+        ],
+        [
+          "按设备分工安排升级",
+          {
+            "caption": "先核对这台电脑上实际运行的程序",
+            "table": [
+              [
+                "使用场景",
+                "建议处理顺序"
+              ],
+              [
+                "只装矿工，连接远端服务器",
+                "留意服务方的维护安排。官方表示单独的矿工客户端可以稍后更新。"
+              ],
+              [
+                "桌面钱包和矿工在同一台电脑",
+                "先核对钱包版本，重启后观察节点同步进度，再检查矿机是否收到新任务。"
+              ],
+              [
+                "多台机器连到自己的 Stratum 服务",
+                "优先更新对外提供任务的服务和节点。先接回一台矿机，确认份额获接受，再恢复其他机器。"
+              ]
+            ]
+          },
+          "对使用 MineLite 的人来说，最容易认错的是版本号。MineLite-POWM v0.1.4 属于第三方矿工，PowMachina v1.0.5 是上游项目版本。更新矿工安装包不会替换你的桌面钱包，也不会更新远端矿池的服务。"
+        ],
+        [
+          "这次对算力和稳定性有什么影响",
+          "新版 Stratum 服务器会让同一计算通道的设备共用区块模板，减少重复准备任务的工作。它还调整了来源地址限制和满载时接纳新连接的方式。假如多台机器在同一时间掉线，先看它们是否共用一个出口或同一节点，再逐台检查显卡。",
+          "官方 Windows 矿工改为通过完整路径加载 GPU 插件，HiveOS 包增加了矿工进程退出后的重启处理。前者影响程序如何找到插件，后者可能减少无人值守时的停工时间。发布说明没有给出 A770 内核提速数据。想比较升级效果，可以同时记下在线时长和有效份额，不要只挑最高的一次算力读数。"
+        ],
+        [
+          "余额没变，先看同步再看结算",
+          "1.0.5 改进了钱包进度领先于节点时的等待处理，区块查询也增加了奖励分配明细。检查一笔迟迟没到的付款时，可以依次核对节点是否同步到相关区块、区块给该地址记了多少贡献，以及这笔贡献是否已满足支付条件。",
+          "以直接记入自己地址的 Sharepool 为例，累计信用额为 0.03 POWM 时，还没达到 0.05 POWM 的支付门槛。达到门槛后也要等支付周期。若第三方矿池先收款再分账，就要查该池的规则。只看矿工界面上的“本次预估”，无法确认钱包是否应该已经到账。"
+        ],
+        [
+          "恢复钱包前，再核对一件事",
+          "这一版给命令行和桌面钱包加入了可选的附加口令。如果创建钱包时使用了附加口令，恢复时需要使用相同的口令。相同的一组助记词搭配不同的附加口令，可能打开另一个空钱包。",
+          {
+            "note": "排查问题时可以提供软件版本、时间、同步高度和脱敏错误提示。任何人都不需要你的助记词、附加口令或钱包文件来核对矿工版本。"
+          }
+        ]
+      ],
+      "en": [
+        [
+          "Why a wallet-only PC comes first",
+          "Imagine an A770 rig that stays connected to a public Stratum server all day. You check payments on a second PC that only runs the desktop wallet. After reading the PowMachina 1.0.5 security notice, you might walk over to the rig first. The wallet PC deserves attention sooner.",
+          "The mainnet release arrived on December 22 UTC, December 23 in Beijing. It addresses issues in the node, Stratum service and wallets. The desktop wallet starts a node of its own, even if you have never launched one from a command prompt.",
+          "The project asked affected operators to update by the end of December 24 UTC, or 08:00 on December 25 in Beijing. That deadline concerns maintenance. Versions 1.0.4 and 1.0.5 agree on which blocks are valid. There is no coordinated algorithm switch at a particular block height."
+        ],
+        [
+          "Plan the update by machine",
+          {
+            "caption": "Identify the software that runs on each computer",
+            "table": [
+              [
+                "Setup",
+                "What to do first"
+              ],
+              [
+                "Miner connected to remote Stratum",
+                "Check the operator’s maintenance window. The project says the standalone mining client can wait."
+              ],
+              [
+                "Wallet and miner on one PC",
+                "Check the wallet version. After restarting, watch node sync and confirm the miner receives fresh work."
+              ],
+              [
+                "Several workers on your own server",
+                "Update the serving node and Stratum service first. Reconnect one worker and verify accepted shares before bringing the others back."
+              ]
+            ]
+          },
+          "Two similar version numbers can cause confusion. MineLite-POWM v0.1.4 identifies the third-party client. PowMachina v1.0.5 identifies the upstream release. Installing a miner package leaves the desktop wallet and the remote operator’s software untouched."
+        ],
+        [
+          "What changes for speed and uptime?",
+          "The updated Stratum service can prepare one block template for devices sharing a lane. It also changes connection limits and how a busy server admits new miners. If several workers disconnect together, first check whether they share a public IP or server before troubleshooting individual GPUs.",
+          "The official Windows miner now loads GPU plugins by their full paths. The HiveOS package can relaunch a miner process that exits. One affects how Windows finds a plugin, while the other can reduce unattended downtime. The announcement contains no A770 kernel speed comparison. Measure uptime and accepted work alongside the peak rate when assessing an upgrade."
+        ],
+        [
+          "A payment can lag behind a share",
+          "Version 1.0.5 improves how the wallet waits for a node that has fallen behind. Block queries also expose reward details. For a missing payment, check whether the node has reached the block, how much credit the block assigned to the address and whether that credit qualifies for payment.",
+          "Under direct Sharepool accounting, for example, 0.03 POWM of accumulated credit is below the 0.05 POWM payout threshold. Even after crossing the threshold, payments follow a schedule. If a third-party operator receives the funds first, its payout rules apply. The local session estimate alone cannot tell you whether a wallet payment is due."
+        ],
+        [
+          "One more check before wallet recovery",
+          "This release adds an optional passphrase to the desktop and command-line wallets. A wallet created with a passphrase needs that same passphrase for recovery. Identical recovery words paired with a different passphrase can open a different wallet with an empty balance.",
+          {
+            "note": "For troubleshooting, share the software version, time, sync height and redacted errors. Nobody needs recovery words, a passphrase or a wallet file to check a miner version."
+          }
+        ]
+      ]
+    },
+    "posted": "2026-12-24"
+  },
+  {
+    "slug": "minelite-windows-gpu",
+    "tag": "MineLite",
+    "kind": "release",
+    "date": "2026-12-24",
+    "sources": [
+      [
+        "MineLite-TRAI minelite-v0.1.0.12",
+        "https://github.com/GeZC1992/MineLite/releases/tag/minelite-v0.6.4"
+      ],
+      [
+        "MineLite-POWM minelite-v0.1.4",
+        "https://github.com/GeZC1992/MineLite/releases/tag/minelite-v0.6.4"
+      ],
+      [
+        "MineLite-RQT minelite-v0.1.3",
+        "https://github.com/GeZC1992/MineLite/releases/tag/minelite-v0.6.4"
+      ]
+    ],
+    "to": "benchmarks/#gui",
+    "zh": [
+      "MineLite 图形版上线，A770 和 RTX 4080 可直接选卡测速",
+      "三款 Windows 矿工统一使用 MineLite 品牌，支持中英文选卡、离线测速和实时温度显示。",
+      "对照两张卡的实测记录"
+    ],
+    "en": [
+      "MineLite brings GPU selection to A770 and RTX 4080 benchmarks",
+      "TRAI, POWM and the RQT testnet client now show recent and average rates in English and Chinese. Offline tests need no wallet.",
+      "Compare both GPU results"
+    ],
+    "body": {
+      "zh": [
+        [
+          "两张显卡，先确认哪张在干活",
+          "一台电脑上装着 Intel Arc A770 和 NVIDIA RTX 4080，想单独测 A770，第一步却要弄清程序里的 GPU 0 是谁。更换矿工后，设备编号还可能改变。三款 Windows 图形版把这一步移到了主窗口。勾选型号就能指定显卡，多选时离线测速会逐张进行。",
+          "12 月 24 日，三个客户端统一使用新名称 MineLite。TRAI、POWM、RQT 保留各自的程序、版本号和收款方式。本文数据来自更名前同一计算引擎的实测，界面用 MineLite 版本回放。首次运行新版，请先检查选中的显卡和功耗设置。",
+          {
+            "figure": "cards",
+            "caption": "TRAI 选卡界面。只勾选 A770 时，滑块调整这张 Intel 显卡的功耗上限。"
+          }
+        ],
+        [
+          "六组离线结果怎么比较",
+          "测试时在同一台电脑上依次选中 A770 16 GB 和 RTX 4080，记录预热后的平均算力。表中的瓦数是功耗上限。三款矿工的计量单位不同，比较两张卡时请看同一行。",
+          {
+            "bench": true,
+            "caption": "Windows 图形版离线记录 · 同一行使用相同算法"
+          },
+          "以 TRAI 为例，4080 的 4.414 MH/s 约为 A770 的 1.95 倍。两张卡的功耗上限却分别是 230 W 和 145 W。要回答“每度电能多挖多少币”，还需要同一统计区间的实际用电量与矿池有效记账。把表里的功耗上限直接当成平均耗电量，会误判能效。",
+          "Intel 功耗可以在启动前逐卡调整。4080 的 230 W 由外部工具设置，显存保持默认频率，测试机另有热点保护。下载包不包含该保护脚本，选中 NVIDIA 也不会自动把显卡设成 230 W。"
+        ],
+        [
+          "首页的 2.347 和表里的 2.266 差在哪里",
+          "两组数据都来自 A770。首页的 2.347 MH/s 取自较早的 TRAI 实池记录，当时上限为 155 W，取运行稳定后的平均值。表里的 2.266 MH/s 来自 145 W 的离线测速。除了版本，功耗和运行方式也变了。两者的差额不能直接归因于更新。",
+          "即便在同一轮测试里，读数也会有差异。显卡旁显示最近一个采样区间的速度，顶部显示预热后的累计平均值。某一次采样突然下降时，先看它在后续区间是否恢复，再决定要不要改参数。"
+        ],
+        [
+          "核心只有 65°C，为什么仍要看显存",
+          "这批记录中，A770 跑 POWM 时核心峰值为 65°C，显存峰值达到 84°C。它们是整轮各自的峰值，未必出现在同一秒。只盯着核心，就看不到显存距离这版程序的 88°C 停机线只剩 4°C。",
+          "如果跑一段时间后算力下降，检查黑色窗口里的温度、功耗和保护提示。尤其要记下另一张卡当时是否满载。机箱内多一张发热的显卡，会改变进风条件。单卡测速完成，也不能替代双卡持续运行验证。"
+        ],
+        [
+          "从测速切到联网前",
+          "完整解压 ZIP，保留 runtime 文件夹。停止目标卡上的其他任务，再打开外层 EXE。离线测速不需要钱包，也不会产生收益。换版本作对照时，保持同一张卡、同一功耗上限和风扇策略。",
+          {
+            "note": "TRAI 和 POWM 分别使用各自主网的公开收款地址。RQT 只连接测试网，填写公开 Key Hash。联网计算收取 1% 开发者费，金额以对应网络或矿池结算为准。"
+          }
+        ]
+      ],
+      "en": [
+        [
+          "Which GPU is actually working?",
+          "Imagine a PC with an Intel Arc A770 and an NVIDIA RTX 4080. Before testing the A770 alone, you used to have to work out which device the program called GPU 0. Another miner might number the same cards differently. The Windows GUI lets you choose by model. Selecting more than one card queues their offline tests in sequence.",
+          "The three Windows clients adopted the MineLite name on December 24. TRAI, POWM and RQT keep separate executables, versions and payout formats. The measurements below use the same engines before the rebrand. The screenshots replay those records in the new UI. Check GPU selection and caps on first launch.",
+          {
+            "figure": "cards",
+            "caption": "The TRAI selection window. With only the A770 checked, the slider applies to that Intel card."
+          }
+        ],
+        [
+          "How to read six offline runs",
+          "We selected the A770 16 GB and the RTX 4080 separately on the same PC and measured the average after warm-up. Watts in the table are power limits. Each row uses a different algorithm, so read across a row when comparing GPUs.",
+          {
+            "bench": true,
+            "caption": "Windows GUI offline results · one algorithm per row"
+          },
+          "On TRAI, the 4080 delivered 4.414 MH/s, about 1.95 times the A770 rate. The two caps were 230 W and 145 W respectively. Comparing coins per kilowatt-hour would require actual energy use and credited work over matching intervals. A power cap cannot supply the missing energy measurement.",
+          "Intel cards have individual sliders. We used an external tool to limit the 4080 to 230 W and left its memory at stock frequency. The test rig also had a separate hotspot guard. Selecting NVIDIA does not apply that cap or install the external guard."
+        ],
+        [
+          "Why the homepage says 2.347 and the table says 2.266",
+          "Both figures came from the A770. The homepage uses a 2.347 MH/s average from the settled portion of an earlier pool run at a 155 W cap. The table shows 2.266 MH/s offline at 145 W. The workload and the power cap changed along with the build. That difference alone cannot establish a regression.",
+          "Two readings can also differ within a single run. The GPU row reports the latest interval. The top figure averages all measured work since warm-up. When the recent rate drops, watch whether it recovers over subsequent intervals before changing settings."
+        ],
+        [
+          "A 65°C core can hide warm memory",
+          "On POWM the A770 core peaked at 65°C while memory peaked at 84°C. These are independent peaks that may have occurred at different times. Monitoring only the core would miss how close memory came to this build’s 88°C stop threshold.",
+          "When the rate tails off, check the console for temperature readings, power and protection events. Note whether the other card was busy. A second GPU changes the air entering the first card’s cooler. A completed single-card test cannot establish sustained dual-card stability."
+        ],
+        [
+          "Before switching to online work",
+          "Extract the entire ZIP and keep the runtime folder. Stop competing jobs on the selected card before opening the top-level EXE. Offline tests need no wallet and earn no coins. When comparing versions, hold the GPU, power limit and fan policy constant.",
+          {
+            "note": "TRAI and POWM use public receiving addresses for their respective mainnets. RQT uses a public Key Hash on testnet only. Online work includes a 1% developer fee. Check the relevant network or pool for settlement."
+          }
+        ]
+      ]
+    },
+    "posted": "2026-12-24"
+  },
+  {
+    "slug": "tenrai-0-1-1",
+    "tag": "TRAI",
+    "kind": "network",
+    "date": "2026-12-23",
+    "sources": [
+      [
+        "Tenrai v0.1.1 · Pre-release",
+        "https://github.com/Tenrai-Technologies-Official/tenrai/releases/tag/v0.1.1"
+      ],
+      [
+        "Tenrai · Pool mining",
+        "https://docs.tenrai-technologies.org/use/mining/pool-mining/"
+      ]
+    ],
+    "to": "trai/",
+    "zh": [
+      "Tenrai v0.1.1 预发布，限制矿池桥接服务的份额验证量",
+      "新版限制单个连接和同组 IP 的验证工作量。本次只发布源码，Windows 用户无需更换 MineLite。",
+      "查看 TRAI 使用教程"
+    ],
+    "en": [
+      "Tenrai v0.1.1 preview changes how bridges verify shares",
+      "The bridge limits verification work by connection and IP group. This source-only preview does not require replacing MineLite on Windows.",
+      "Open the TRAI guide"
+    ],
+    "body": {
+      "zh": [
+        [
+          "限制的是验证工作量",
+          "如果 A770 的窗口仍显示每秒两百多万次计算，矿池网页上的曲线却突然下滑，该不该先调高功耗？Tenrai 在 12 月 23 日发布的 v0.1.1 预览版，恰好说明了为什么要把本机计算和矿池验收分开看。",
+          "本次改动涉及公共 Stratum 桥接服务。矿工收到任务后在显卡上计算，把达到矿池要求的结果作为份额提交。桥接服务需要逐笔检查这些提交。新版给单条连接和一组 IP 来源的验证工作量加了限制。公告没有公布统一的每秒速率，也没有说超过某个显卡算力就会被拒绝。",
+          "这是仅提供源码的预发布版。你使用的矿池是否已部署、何时启用、具体如何设置，仍需看运营方说明。仅凭矿池曲线发生变化，不能确定与这次更新有关。"
+        ],
+        [
+          "份额减少一半，算力也少了一半吗？",
+          "矿池可以调整份额难度，避免高算力机器提交得过于频繁。Tenrai 参考矿池的文档给出的目标是每个工作节点约 20 秒提交一次。这个数字用于解释难度调节机制，不能当成所有矿池统一的出错判据。",
+          "举一个简化例子。第一段时间里，矿池接受了 60 份难度为 1 的工作。相同长度的第二段里，只接受了 30 份，但难度改为 2。用份额数量乘以各自的相对难度，两段都是 60 个工作单位。只看提交计数，就会把同样多的有效工作误读成算力腰斩。",
+          {
+            "note": "对照前后两段记录时，至少记下时间范围、份额难度、接受数、拒绝数和过期数。难度不断变化时，优先看矿池按难度折算的有效工作量。"
+          }
+        ],
+        [
+          "多张卡共用一个出口，怎样定位问题",
+          "家用路由器后面的两台电脑可以有不同的矿机名，却共用一个公网 IP。名称有助于分开统计，但不能保证服务端一定把连接放进不同的 IP 组。如果两个工作节点同时出现问题，先比较两份日志的时间，比逐张卡重装驱动更有用。",
+          {
+            "caption": "将本机读数与矿池日志对齐后再判断",
+            "table": [
+              [
+                "看到的现象",
+                "先查什么"
+              ],
+              [
+                "只有一张卡的离线测速也下降",
+                "对照这张卡的频率、显存温度、功耗上限和其他占用进程。"
+              ],
+              [
+                "本地稳定，接受份额减少，拒绝数没变",
+                "核对难度是否提高，两边的平均时间窗口是否一致。"
+              ],
+              [
+                "多台机器同时断线或过期增加",
+                "对照网络延迟、重连时间、矿池维护公告和桥接服务错误提示。"
+              ],
+              [
+                "接受份额正常，钱包暂未到账",
+                "查看结算模式、待确认记录与最低支付门槛。"
+              ]
+            ]
+          },
+          "如果需要向矿池反馈，提交带时区的故障时间、节点域名、客户端版本和脱敏错误信息。让运营方查同一时段的服务端记录，比只发一张平均算力截图更容易确定原因。"
+        ],
+        [
+          "节点更新也关系到自建矿池",
+          "本次预发布还让大型快照可以分块处理，以降低导入和导出过程中的内存峰值。后台清理旧索引的任务在中断后可以继续。自建节点的用户可以比较更新前后的同步进度、内存峰值和恢复时间。",
+          "对于只连远端矿池的 Windows 用户，这些改动没有给出新的显卡参数建议。先用现有配置留下一份离线基准和一份正常时段的矿池记录，等运营方确认部署以后，再用相同设置复测，才能区分服务端变化与本机性能波动。"
+        ]
+      ],
+      "en": [
+        [
+          "What the bridge is limiting",
+          "An A770 can still report over two million hashes a second while the pool graph drops. Should you raise the power limit? Tenrai’s v0.1.1 preview, published on December 23, illustrates why it pays to check local compute and pool acceptance separately.",
+          "The change concerns the public Stratum bridge. Your GPU works on a job and submits results that meet the pool’s share target. The bridge has to verify those submissions. The preview limits verification work for a connection and for a group of IP addresses. The announcement specifies no universal rate per second or maximum GPU hashrate.",
+          "This is a source-only preview. Operators decide whether to deploy it, when to switch and how to configure their service. A change in the pool chart is insufficient evidence that this release caused it."
+        ],
+        [
+          "Do half as many shares mean half the work?",
+          "Pools can raise share difficulty so that faster rigs submit less frequently. The Tenrai reference pool documents a target interval of roughly 20 seconds per worker. That describes how one implementation tunes difficulty. Other operators may use different settings.",
+          "Consider two equally long intervals. In the first, a pool accepts 60 shares at relative difficulty 1. In the second, it accepts only 30 at difficulty 2. Multiplying each count by its difficulty gives 60 units of work in both intervals. Looking at the raw count alone would make steady work look like a 50% drop.",
+          {
+            "note": "Record the time window, difficulty, accepted shares, rejects and stale shares. When difficulty varies within a window, use the pool’s difficulty-weighted work figure if available."
+          }
+        ],
+        [
+          "Troubleshooting rigs behind one router",
+          "Two computers behind a home router can have separate worker names but share one public IP. Labels help you separate statistics. They do not guarantee that the bridge assigns the connections to different IP groups. Compare timestamps across workers before reinstalling drivers on each rig.",
+          {
+            "caption": "Match local readings to the same period in the pool log",
+            "table": [
+              [
+                "Observation",
+                "First check"
+              ],
+              [
+                "One card also slows down offline",
+                "Compare clocks, VRAM temperature, power limits and other GPU workloads."
+              ],
+              [
+                "Local rate holds, accepted count falls, rejects stay flat",
+                "Check for higher share difficulty and mismatched averaging windows."
+              ],
+              [
+                "Several rigs disconnect or report more stale work together",
+                "Compare latency, reconnect times, maintenance notices and bridge errors."
+              ],
+              [
+                "Shares are accepted but the wallet is unchanged",
+                "Check the payout method, pending credit and payment threshold."
+              ]
+            ]
+          },
+          "When contacting a pool, include the time zone, endpoint, miner version and a redacted error message. That gives the operator a chance to match the incident to a server event. A screenshot of a moving average alone rarely supplies enough context."
+        ],
+        [
+          "What node operators can measure",
+          "The preview also handles large snapshots in chunks to lower peak memory use during import and export. Background cleanup can resume after interruption. Operators who run their own nodes can track sync progress, peak memory and recovery times across an upgrade.",
+          "For Windows users on a remote pool, the release gives no new GPU tuning recommendations. Save an offline baseline and a pool log from normal operation. Once the operator confirms deployment, repeat the comparison with the same settings. This helps separate a service change from a change in local speed."
+        ]
+      ]
+    },
+    "posted": "2026-12-24"
+  },
+  {
+    "slug": "requant-explorer-network",
+    "tag": "RQT",
+    "kind": "network",
+    "date": "2026-12-17",
+    "sources": [
+      [
+        "Requant · Explorer #12",
+        "https://github.com/requant-network/requant/pull/12"
+      ],
+      [
+        "Requant · Pool",
+        "https://requant.network/docs/pool"
+      ],
+      [
+        "Requant · FAQ",
+        "https://requant.network/docs/faq"
+      ]
+    ],
+    "to": "rqt/#setup",
+    "zh": [
+      "Requant 区块浏览器更新网络标识，RQT 仍在测试网",
+      "区块浏览器将按实际连接的网络显示标识。看到主网相关代码，不代表主网已经开放。",
+      "查看 RQT 测试网教程"
+    ],
+    "en": [
+      "Requant Explorer gains network labels. RQT stays on testnet",
+      "Explorer can now display the network a node actually uses. Mainnet code alone does not signal a public launch.",
+      "Open the RQT testnet guide"
+    ],
+    "body": {
+      "zh": [
+        [
+          "出现“主网”两个字，先看它出现在什么地方",
+          "12 月 17 日，Requant 合并了区块浏览器的一项修改。旧页面把网络名称固定写成了测试网。开发者在本地启动另一套网络配置时，即使节点已经切换，浏览器仍可能显示原来的标签。新代码改为向正在运行的节点读取实际网络身份。",
+          "这次合并涉及普通页面、错误页、矿池页和矿工页。网络信息页还会显示链 ID 和创世区块。合并记录特别说明，这次验证在本地完成，没有借此更新公共服务器。看到代码库里出现主网配置，最多能说明软件正在为不同网络做准备。",
+          "截至本篇核对时，Requant 官方仍把公开网络列为测试网。对矿工来说，眼下最有价值的是验证显卡能否计算、提交是否有效、工作节点能否正确归属。测试币没有实际价值，网络也可能重置。"
+        ],
+        [
+          "钱包、矿池和矿工，三处如何对上",
+          "第一次连接时，建议先在钱包的收款页确认网络，再检查矿池页面显示的网络标识，最后填写矿工需要的公开收款信息。只比较地址的开头几个字符，很难发现你在查看另一个网络或另一个收款账户。",
+          {
+            "caption": "MineLite-RQT 测试网连接前的核对项",
+            "table": [
+              [
+                "位置",
+                "要核对的内容"
+              ],
+              [
+                "钱包收款页",
+                "选中测试网账户，找明确标注为公开 Key Hash 的字段。"
+              ],
+              [
+                "矿工输入框",
+                "需要 64 位十六进制的公开标识。trq1 开头的完整收款地址不能直接填入这个框。"
+              ],
+              [
+                "官方测试池",
+                "当前文档列出的端点是 pool.requant.network:19340，使用 JSON-RPC。"
+              ],
+              [
+                "区块浏览器",
+                "先看网络标识，再核对矿工名、最后提交时间和份额是否变化。"
+              ]
+            ]
+          },
+          {
+            "note": "有些私钥也是 64 位十六进制字符串。长度正确不等于可以公开。找不到标明用途的字段就先停下，不要把私钥或助记词粘贴进矿工。"
+          }
+        ],
+        [
+          "有票速却看不到余额，先看三个阶段",
+          "第一步是本机计算。测速窗口中的 M tickets/s 表示每秒处理多少百万张候选票。程序可以完全离线测出这个数字，因此只要看到票速，还不能断定矿池已经收到工作。",
+          "第二步是矿池验收。按文档给出的默认难度，平均约 1,678 万张候选票产生一份满足条件的提交。拿 A770 离线记录 2.639 M tickets/s 做一个量级估算，假如联网后保持相同速度，平均约 6.4 秒才有一次机会。实际间隔是随机的，也会随任务难度和有效在线时间改变。",
+          "第三步才是结算。公共测试池按最近一段份额分摊出块所得。按当前规则，相关区块在最佳链上达到 100 个区块深度后，信用额才转成余额。随后矿池还会按支付周期检查最低余额。程序里出现有效份额和钱包收到付款，中间可能隔着多个步骤。"
+        ],
+        [
+          "拿这次更新做一次有效的兼容性测试",
+          "记录显卡型号、驱动版本、矿工版本和开始时间，先跑一次离线测速，再看联网后的首个有效份额。若本地一直有票速，矿池却没有对应工作节点，先排查网络和收款标识。若份额已经计入，优先看区块和结算状态。两种情况的处理办法完全不同。",
+          "这次区块浏览器改动的意义就在这里。将来多个网络同时存在时，你可以先确认自己在查哪条链，再追查一笔记录去了哪里。"
+        ]
+      ],
+      "en": [
+        [
+          "Where did the word “mainnet” appear?",
+          "On December 17 in Beijing, Requant merged a change to its block explorer. Older pages had a fixed testnet label. A developer running a different local network could switch the node configuration and still see the old label. The revised explorer reads the identity of the node it is actually serving.",
+          "The change covers regular pages, error pages, the pool view and individual worker pages. The Network view adds a chain ID and genesis block. The merge record describes local verification and explicitly says the change did not update a public server. A mainnet profile in the repository shows the software is preparing to distinguish networks.",
+          "At the time of this review, Requant still describes its public network as a testnet. It is useful for checking GPU execution, valid submissions and worker attribution. Test coins have no monetary value and the network may reset."
+        ],
+        [
+          "Match the wallet, the pool and the client",
+          "Start with the network shown on the wallet’s Receive screen. Check the network on the pool page, then copy the public payout field required by the miner. Comparing the first few address characters alone can leave you looking at a different network or receiving account.",
+          {
+            "caption": "Connection checks for MineLite-RQT on testnet",
+            "table": [
+              [
+                "Where",
+                "What to check"
+              ],
+              [
+                "Wallet",
+                "Select a testnet account and locate the field explicitly marked as the public Key Hash."
+              ],
+              [
+                "Miner",
+                "Use the public 64-character hexadecimal identifier. The complete trq1 address will not fit this field."
+              ],
+              [
+                "Public test pool",
+                "The documented endpoint is pool.requant.network:19340 and the protocol is JSON-RPC."
+              ],
+              [
+                "Explorer",
+                "Confirm the network before checking the worker name, last submission and share count."
+              ]
+            ]
+          },
+          {
+            "note": "Some private keys also have 64 hexadecimal characters. Length alone does not identify public information. If the field is unclear, stop. Never paste recovery words or private keys into a miner."
+          }
+        ],
+        [
+          "Why a ticket rate can appear before a balance",
+          "First comes local computation. M tickets/s measures millions of candidate tickets per second. An offline benchmark can produce this number without contacting any server. A rate on the screen cannot establish that the pool has seen work.",
+          "Next comes pool verification. At the documented default difficulty, it takes roughly 16.78 million candidates on average to find a qualifying share. For scale, the A770 recorded 2.639 M tickets/s offline. If it maintained that speed online, that would mean one opportunity about every 6.4 seconds on average. Actual intervals vary with chance, job difficulty and time spent on valid work.",
+          "Settlement follows. The public test pool divides rewards over a window of recent shares. Under its documented rules, credit becomes a balance once the relevant block is 100 blocks deep on the best chain. Payment also depends on a balance threshold and a payout cycle. Several steps separate an accepted share from a wallet payment."
+        ],
+        [
+          "A useful compatibility test",
+          "Record your GPU, driver, client version and start time. Take one offline reading, then look for the first accepted share online. If there is a steady local rate but no corresponding worker, check connectivity and the public payee. If shares already appear, look at block maturity and settlement instead.",
+          "That is the practical value of the explorer change. Whenever multiple networks coexist, you can establish which chain you are viewing before trying to trace an individual record."
+        ]
+      ]
+    },
+    "posted": "2026-12-24"
+  },
+  {
+    "slug": "intel-arc-9261",
+    "tag": "Intel Arc",
+    "kind": "driver",
+    "date": "2026-12-11",
+    "sources": [
+      [
+        "Intel · 32.0.101.9261 WHQL",
+        "https://www.intel.com/content/www/us/en/download/785597/intel-graphics-software.html"
+      ],
+      [
+        "Intel · Release notes (PDF)",
+        "https://downloadmirror.intel.com/934965/ReleaseNotes__101.9261_WHQL.pdf"
+      ]
+    ],
+    "to": "arc-b-series/",
+    "zh": [
+      "锐炫 A、B 系列迎来 9261 WHQL 驱动，如何对比升级前后的算力？",
+      "A770 和 B580 都在适用系列内。更新驱动后，如何判断离线测速结果是否有变化？",
+      "查看 B 系列验证方法"
+    ],
+    "en": [
+      "Intel 9261 WHQL driver covers Arc A-Series and B-Series",
+      "The A770 and B580 families are covered. Here is how to compare offline benchmarks after a driver change.",
+      "See the B-Series checklist"
+    ],
+    "body": {
+      "zh": [
+        [
+          "驱动更新，哪些变化和挖矿有关？",
+          "Intel 在 12 月 11 日的 Windows 下载页列出了 32.0.101.9261 WHQL 驱动，覆盖锐炫 A 系列和 B 系列。发布说明重点介绍了《流放之路 2》和《Silver Palace》等游戏的支持。对同时拿显卡玩游戏和挖矿的人来说，是否安装有两个不同的判断标准。",
+          "游戏更新可能解决渲染问题，而矿工更关心的是程序能否识别显卡、计算任务能否正确结束、温度和功耗读数是否正常。这份公告没有提供 TRAI、POWM 或 RQT 的新旧驱动对照结果。单凭版本号无法回答“A770 能多跑多少”。",
+          "值得先做的事情很简单。在换掉旧驱动以前，给自己的显卡留下一份可以复测的记录。更新后如果程序报错，原始记录也能帮助你判断问题从哪一步开始。"
+        ],
+        [
+          "先留下可比较的旧版记录",
+          "如果电脑上还装着一张 RTX 4080，先决定测试时让它保持空闲，还是继续同样的工作。两轮之间改变另一张显卡的负载，会同时改变机箱内的温度。风扇曲线、侧板开合、显示器连接和后台任务也尽量保持一致。",
+          "选定同一款矿工和同一个币。保留原有的温控措施，在相同功耗限制下完成多次离线测速。建议每轮记录预热后的平均值，另外保留最高显存温度。首次运行可能花时间准备计算任务，可以把首次准备耗时单独记下来。",
+          {
+            "caption": "升级前后，各记录一份相同格式的数据",
+            "table": [
+              [
+                "记录项",
+                "记录方法"
+              ],
+              [
+                "环境",
+                "显卡完整型号与显存容量、驱动完整版本、矿工版本。"
+              ],
+              [
+                "运行条件",
+                "功耗上限、风扇模式、另一张卡的负载和机箱状态。"
+              ],
+              [
+                "计算结果",
+                "每轮最终平均算力、完成或中断、报错原文。保留相同单位。"
+              ],
+              [
+                "散热与耗电",
+                "核心和显存各自的峰值。有实测功耗时，另记同一时间段的均值。"
+              ]
+            ]
+          }
+        ],
+        [
+          "看到 2% 提升，怎么判断值不值得留",
+          "假设升级前的三轮测试分别是 298、300、302 kH/s，升级后是 304、306、308 kH/s。取中间值，差额为 6 kH/s，约 2%。这是演示算法的假设数据，并非 9261 驱动的实测成绩。",
+          "如果升级后的三个数换成 294、306、318 kH/s，中间值依然提高 2%，但波动大了很多。下一步应查温度、后台程序和是否触发保护，再决定是否延长测试。若同时实测功耗也增长了 5%，算力提高 2% 对每瓦效率反而不利。",
+          "离线表现稳定之后，再看实池。比较相同时段的在线率、按难度折算的有效工作量和拒绝情况。矿池难度或币价的变化不适合用来判断驱动好坏。"
+        ],
+        [
+          "A770 和 B580 的结论要分开",
+          "MineLite 保留了 A770 16 GB 的实际测速记录，可以用来了解不同矿工各自显示什么单位。B570、B580 的 Xe2 路径目前只通过了离线编译，还没有这两张卡的实测数据。Intel 驱动列出某个型号，并不能证明矿工已在那张卡上通过稳定性验证。",
+          {
+            "note": "升级后若显卡消失、温度读数缺失或自检失败，先停止带载，记录出错步骤和驱动版本。优先恢复可靠的监控和可重复的自检，再比较速度。"
+          }
+        ]
+      ],
+      "en": [
+        [
+          "What matters to a miner in a driver release?",
+          "Intel’s Windows download page dated December 11 lists 32.0.101.9261 WHQL for Arc A-Series and B-Series graphics. The release highlights game support for titles including Path of Exile 2 and Silver Palace. Owners who use the same card for mining and gaming have two different decisions to make.",
+          "A rendering fix can matter in a game. A miner needs reliable GPU detection, correct completion of compute jobs, and working temperature and power readings. The announcement gives no before-and-after results for TRAI, POWM or RQT. It cannot tell you how much faster an A770 will run.",
+          "Before replacing the existing driver, save a result you can reproduce on your own rig. If the client fails after the change, that record can help identify the first step that broke."
+        ],
+        [
+          "Capture a baseline you can repeat",
+          "If an RTX 4080 shares the case, decide whether it will remain idle or continue the same workload. Switching its workload between tests also changes the air temperature inside the case. Keep the fan curve, side panel, display connections and background tasks consistent.",
+          "Pick one miner and one coin. Keep thermal protection enabled and complete several offline runs at the same power limit. Save each post-warm-up average and the peak memory temperature. A first launch can spend extra time preparing work, so record that delay separately.",
+          {
+            "caption": "Record the same fields before and after the upgrade",
+            "table": [
+              [
+                "Field",
+                "What to record"
+              ],
+              [
+                "Environment",
+                "Exact GPU model, VRAM capacity, full driver version and miner version."
+              ],
+              [
+                "Conditions",
+                "Power limit, fan mode, workload on the second card and case configuration."
+              ],
+              [
+                "Compute results",
+                "Final average for each run, completion status and any errors. Use consistent units."
+              ],
+              [
+                "Cooling and power",
+                "Peak core and VRAM temperatures separately. If available, record mean power over the same interval."
+              ]
+            ]
+          }
+        ],
+        [
+          "How much confidence should you put in 2%?",
+          "Suppose three runs before an upgrade yield 298, 300 and 302 kH/s. Afterward, the readings are 304, 306 and 308 kH/s. The median rises by 6 kH/s, or 2%. These numbers illustrate the calculation. They are not measurements of driver 9261.",
+          "Now change the second set to 294, 306 and 318 kH/s. The median still rises by 2%, but the range has widened considerably. Check temperatures, background activity and protection events before extending the test. If measured power also rose by 5%, a 2% speed gain would leave you with fewer hashes per watt.",
+          "Once the offline runs are consistent, compare pool uptime, difficulty-weighted work and rejections over matching periods. A change in coin price or pool difficulty tells you little about the driver."
+        ],
+        [
+          "Keep A770 and B580 conclusions separate",
+          "MineLite includes hardware results for the A770 16 GB that illustrate the units used by each miner. The B570 and B580 Xe2 paths have passed offline compilation only. We do not yet have measurements from those cards. A GPU appearing in Intel’s driver list is only one part of validating sustained mining on that model.",
+          {
+            "note": "If a card disappears, sensors stop reporting or a self-test fails, stop the workload and record the step and driver version. Restore reliable monitoring and repeatable self-tests before comparing speed."
+          }
+        ]
+      ]
+    },
+    "posted": "2026-12-24"
+  }
+]

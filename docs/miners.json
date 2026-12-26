@@ -1,0 +1,429 @@
+{
+  "publisher": "MineLite",
+  "website": "https://gezc1992.github.io/MineLite/",
+  "scope": "One Windows x64 ZIP. Verified platform routes: Arc A770 and RTX 4080. Other GPU listings and old engine measurements are historical.",
+  "miners": [
+    {
+      "coin": "TRAI",
+      "name": "Tenrai",
+      "algorithm": "TenQ",
+      "platform": "Windows x64",
+      "gpu_tested": "Intel Arc A770 16 GB and NVIDIA GeForce RTX 4080 (separate offline runs)",
+      "version": "0.6.4",
+      "repository": "https://github.com/GeZC1992/MineLite",
+      "release": "https://github.com/GeZC1992/MineLite/releases/tag/minelite-v0.6.4",
+      "zip": "https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.4/MineLite-v0.6.4-windows-x64.zip",
+      "sha256": "75d221e89a07e2e67657a1b85ef38f349ac9cb5df91261f80b92e99e94b2b603",
+      "guide_en": "https://gezc1992.github.io/MineLite/trai/",
+      "guide_zh": "https://gezc1992.github.io/MineLite/zh/trai/",
+      "fee_percent_of_completed_batches": 1,
+      "power_limit_W": 155,
+      "thermal": {
+        "warning_C": 80,
+        "reduce_duty_at_C": 86,
+        "reduced_duty_percent": 95,
+        "stop_C": 88
+      },
+      "test": {
+        "date": "2026-12-23",
+        "duration_seconds": 210,
+        "mean_hashrate_including_fee": 2.156,
+        "unit": "MH/s",
+        "peak_core_C": 71,
+        "peak_vram_C": 82,
+        "other_gpu": "RTX 4080 mining Pearl",
+        "last_90s_mean": 2.347,
+        "fan": "existing curve",
+        "user_accepted": 39,
+        "user_rejected": 0,
+        "user_stale": 0,
+        "build": "v0.1.0.8 candidate"
+      },
+      "product": "MineLite",
+      "executable": "MineLite.exe",
+      "intel_opencl_simd8": [
+        "A770 8 GB",
+        "A750",
+        "A580",
+        "A380"
+      ],
+      "intel_optimized": "A770 16 GB",
+      "display_hashrate": {
+        "value": 2.347,
+        "unit": "MH/s",
+        "statistic": "post-startup mean",
+        "includes_developer_work": true,
+        "window_start_seconds": 120,
+        "window_end_seconds": 210
+      },
+      "intel_experimental": [
+        "A770 8 GB",
+        "A750",
+        "A580",
+        "A380",
+        "B570",
+        "B580"
+      ],
+      "xe2_status": "offline compilation for BMG-G21, no B-series hardware test",
+      "gui_benchmarks": {
+        "A770 16 GB": {
+          "offline": true,
+          "version": "0.1.0.12",
+          "average": 2.266,
+          "unit": "MH/s",
+          "elapsed_seconds": 50.84,
+          "measurement_seconds": 24.994,
+          "power_limit_W": 145,
+          "cap_control": "Intel slider",
+          "max_core_C": 64.0,
+          "max_vram_C": 78.0
+        },
+        "RTX 4080": {
+          "offline": true,
+          "version": "0.1.0.12",
+          "average": 4.414,
+          "unit": "MH/s",
+          "elapsed_seconds": 50.74,
+          "measurement_seconds": 37.296,
+          "power_limit_W": 230,
+          "cap_control": "external",
+          "max_core_C": 60.0,
+          "max_vram_C": 74.0
+        }
+      },
+      "screenshots": {
+        "intel": "https://gezc1992.github.io/MineLite/images/gui/trai-intel.png",
+        "nvidia": "https://gezc1992.github.io/MineLite/images/gui/trai-nvidia.png",
+        "zh": "https://gezc1992.github.io/MineLite/images/gui/trai-zh-cards.png",
+        "en": "https://gezc1992.github.io/MineLite/images/gui/trai-en-cards.png"
+      },
+      "walkthrough_zh": "https://gezc1992.github.io/MineLite/zh/trai/#setup",
+      "walkthrough_en": "https://gezc1992.github.io/MineLite/trai/#setup",
+      "nvidia_power_control": {
+        "range": "per GPU via NVML",
+        "apply": "task start",
+        "restore": "on normal stop",
+        "tested": "RTX 4080",
+        "from_W": 220,
+        "set_W": 180,
+        "restored_W": 220,
+        "external_hotspot_guard_bundled": false
+      }
+    },
+    {
+      "coin": "POWM",
+      "name": "PowMachina",
+      "algorithm": "MachinaHash-G",
+      "platform": "Windows x64",
+      "gpu_tested": "Intel Arc A770 16 GB and NVIDIA GeForce RTX 4080 (separate offline runs)",
+      "version": "0.6.4",
+      "repository": "https://github.com/GeZC1992/MineLite",
+      "release": "https://github.com/GeZC1992/MineLite/releases/tag/minelite-v0.6.4",
+      "zip": "https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.4/MineLite-v0.6.4-windows-x64.zip",
+      "sha256": "75d221e89a07e2e67657a1b85ef38f349ac9cb5df91261f80b92e99e94b2b603",
+      "guide_en": "https://gezc1992.github.io/MineLite/powm/",
+      "guide_zh": "https://gezc1992.github.io/MineLite/zh/powm/",
+      "fee_percent_of_completed_batches": 1,
+      "power_limit_W": 142,
+      "thermal": {
+        "warning_C": 80,
+        "reduce_duty_at_C": null,
+        "stop_C": 88
+      },
+      "test": {
+        "date": "2026-12-23",
+        "duration_seconds": 900,
+        "mean_hashrate_including_fee": 314.94,
+        "unit": "kH/s",
+        "peak_core_C": 65,
+        "peak_vram_C": 84,
+        "other_gpu": "RTX 4080 mining Pearl",
+        "fan": "100% applied externally",
+        "user_accepted": 31,
+        "user_rejected": 0,
+        "first_30s": 294.91,
+        "following_29_windows_mean": 315.63,
+        "following_29_windows_min": 314.57,
+        "user_equivalent_kHs": 311.81,
+        "build": "v0.1.0 candidate"
+      },
+      "product": "MineLite",
+      "executable": "MineLite.exe",
+      "display_hashrate": {
+        "value": 315.63,
+        "unit": "kH/s",
+        "statistic": "post-startup mean",
+        "includes_developer_work": true,
+        "window_start_seconds": 30,
+        "window_end_seconds": 900
+      },
+      "intel_experimental": [
+        "A770 8 GB",
+        "A750",
+        "A580",
+        "A380",
+        "B570",
+        "B580"
+      ],
+      "xe2_status": "offline compilation for BMG-G21, no B-series hardware test",
+      "developer_config": {
+        "network": "mainnet",
+        "endpoint": "https://arctrail-fees-cloud1-d1gbnjlcj31588d51.webapps.tcloudbase.com/powm/mainnet/fee-v1.json",
+        "refresh_hours": 24,
+        "signature": "Ed25519",
+        "verified_cache": true,
+        "remote_fields": [
+          "developer_wallet",
+          "developer_pool"
+        ],
+        "network_switching": false
+      },
+      "gui_benchmarks": {
+        "A770 16 GB": {
+          "offline": true,
+          "version": "0.1.4",
+          "average": 305.63,
+          "unit": "kH/s",
+          "elapsed_seconds": 50.46,
+          "measurement_seconds": 48.246,
+          "power_limit_W": 132,
+          "cap_control": "Intel slider",
+          "max_core_C": 65.0,
+          "max_vram_C": 84.0
+        },
+        "RTX 4080": {
+          "offline": true,
+          "version": "0.1.4",
+          "average": 651.94,
+          "unit": "kH/s",
+          "elapsed_seconds": 50.33,
+          "measurement_seconds": 40.08,
+          "power_limit_W": 230,
+          "cap_control": "external",
+          "max_core_C": 57.0,
+          "max_vram_C": 78.0
+        }
+      },
+      "screenshots": {
+        "intel": "https://gezc1992.github.io/MineLite/images/gui/powm-intel.png",
+        "nvidia": "https://gezc1992.github.io/MineLite/images/gui/powm-nvidia.png",
+        "zh": "https://gezc1992.github.io/MineLite/images/gui/powm-zh-cards.png",
+        "en": "https://gezc1992.github.io/MineLite/images/gui/powm-en-cards.png"
+      },
+      "walkthrough_zh": "https://gezc1992.github.io/MineLite/zh/powm/#setup",
+      "walkthrough_en": "https://gezc1992.github.io/MineLite/powm/#setup",
+      "nvidia_power_control": {
+        "range": "per GPU via NVML",
+        "apply": "task start",
+        "restore": "on normal stop",
+        "tested": "RTX 4080",
+        "from_W": 220,
+        "set_W": 190,
+        "restored_W": 220,
+        "external_hotspot_guard_bundled": false
+      }
+    },
+    {
+      "coin": "RQT",
+      "name": "Requant",
+      "network": "testnet only",
+      "algorithm": "TNet v1",
+      "platform": "Windows x64",
+      "gpu_tested": "Intel Arc A770 16 GB and NVIDIA GeForce RTX 4080 (separate offline runs)",
+      "guide_en": "https://gezc1992.github.io/MineLite/rqt/",
+      "guide_zh": "https://gezc1992.github.io/MineLite/zh/rqt/",
+      "fee_percent_of_completed_batches": 1,
+      "power_limit_W": 145,
+      "thermal": {
+        "warning_C": 80,
+        "stop_C": 88,
+        "automatic_restart": false
+      },
+      "test": {
+        "date": "2026-12-23",
+        "mode": "offline benchmark",
+        "duration_seconds": 30,
+        "unit": "M tickets/s",
+        "build": "v0.1.0 pre-release A770 ESIMD",
+        "peak_core_C": 67,
+        "peak_vram_C": 72,
+        "fee_charged": false
+      },
+      "display_hashrate": {
+        "value": 2.76,
+        "unit": "M tickets/s",
+        "statistic": "offline benchmark after setup",
+        "includes_developer_work": false
+      },
+      "product": "MineLite",
+      "executable": "MineLite.exe",
+      "version": "0.6.4",
+      "repository": "https://github.com/GeZC1992/MineLite",
+      "release": "https://github.com/GeZC1992/MineLite/releases/tag/minelite-v0.6.4",
+      "zip": "https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.4/MineLite-v0.6.4-windows-x64.zip",
+      "sha256": "75d221e89a07e2e67657a1b85ef38f349ac9cb5df91261f80b92e99e94b2b603",
+      "intel_experimental": [
+        "A770 8 GB",
+        "A750",
+        "A580",
+        "A380",
+        "B570",
+        "B580"
+      ],
+      "xe2_status": "offline compilation for BMG-G21, no B-series hardware test",
+      "developer_config": {
+        "network": "testnet",
+        "endpoint": "https://arctrail-fees-cloud1-d1gbnjlcj31588d51.webapps.tcloudbase.com/rqt/testnet/fee-v1.json",
+        "refresh_hours": 24,
+        "signature": "Ed25519",
+        "verified_cache": true,
+        "remote_fields": [
+          "developer_wallet",
+          "developer_pool"
+        ],
+        "network_switching": false
+      },
+      "gui_benchmarks": {
+        "A770 16 GB": {
+          "offline": true,
+          "version": "0.1.3",
+          "average": 2.639,
+          "unit": "M tickets/s",
+          "elapsed_seconds": 50.17,
+          "measurement_seconds": 48.77,
+          "power_limit_W": 135,
+          "cap_control": "Intel slider",
+          "max_core_C": 66.0,
+          "max_vram_C": 72.0
+        },
+        "RTX 4080": {
+          "offline": true,
+          "version": "0.1.3",
+          "average": 6.836,
+          "unit": "M tickets/s",
+          "elapsed_seconds": 50.54,
+          "measurement_seconds": 48.816,
+          "power_limit_W": 230,
+          "cap_control": "external",
+          "max_core_C": 64.0,
+          "max_vram_C": 66.0
+        }
+      },
+      "screenshots": {
+        "intel": "https://gezc1992.github.io/MineLite/images/gui/rqt-intel.png",
+        "nvidia": "https://gezc1992.github.io/MineLite/images/gui/rqt-nvidia.png",
+        "zh": "https://gezc1992.github.io/MineLite/images/gui/rqt-zh-cards.png",
+        "en": "https://gezc1992.github.io/MineLite/images/gui/rqt-en-cards.png"
+      },
+      "walkthrough_zh": "https://gezc1992.github.io/MineLite/zh/rqt/#setup",
+      "walkthrough_en": "https://gezc1992.github.io/MineLite/rqt/#setup",
+      "nvidia_power_control": {
+        "range": "per GPU via NVML",
+        "apply": "task start",
+        "restore": "on normal stop",
+        "tested": "RTX 4080",
+        "from_W": 220,
+        "set_W": 200,
+        "restored_W": 220,
+        "external_hotspot_guard_bundled": false
+      }
+    },
+    {
+      "version": "0.6.4",
+      "website": "https://gezc1992.github.io/MineLite/",
+      "repository": "https://github.com/GeZC1992/MineLite",
+      "release": "https://github.com/GeZC1992/MineLite/releases/tag/minelite-v0.6.4",
+      "zip": "https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.4/MineLite-v0.6.4-windows-x64.zip",
+      "sha256": "75d221e89a07e2e67657a1b85ef38f349ac9cb5df91261f80b92e99e94b2b603",
+      "bytes": 69099025,
+      "product": "MineLite",
+      "executable": "MineLite.exe",
+      "platform": "Windows x64",
+      "coin": "PRL",
+      "name": "Pearl",
+      "algorithm": "PearlHash",
+      "network": "mainnet",
+      "guide_en": "https://gezc1992.github.io/MineLite/#prl",
+      "guide_zh": "https://gezc1992.github.io/MineLite/zh/#prl",
+      "fees": {
+        "intel": "MineLite 1%",
+        "nvidia": "MineLite 0%, upstream SRBMiner 3.9.5 2%"
+      }
+    }
+  ],
+  "intel_arc_desktop": [
+    {
+      "model": "Intel Arc A770",
+      "memory_GB": 16,
+      "bandwidth_GBs": 560,
+      "spec": "https://www.intel.com/content/www/us/en/products/sku/229151/intel-arc-a770-graphics-16gb/specifications.html",
+      "status": "hardware tested",
+      "guide_en": "https://gezc1992.github.io/MineLite/arc-a-series/#a770-16gb",
+      "guide_zh": "https://gezc1992.github.io/MineLite/zh/arc-a-series/#a770-16gb"
+    },
+    {
+      "model": "Intel Arc A770",
+      "memory_GB": 8,
+      "bandwidth_GBs": 512,
+      "spec": "https://www.intel.com/content/www/us/en/products/sku/227955/intel-arc-a770-graphics-8gb/specifications.html",
+      "status": "experimental, not hardware tested",
+      "guide_en": "https://gezc1992.github.io/MineLite/arc-a-series/#a770-8gb",
+      "guide_zh": "https://gezc1992.github.io/MineLite/zh/arc-a-series/#a770-8gb"
+    },
+    {
+      "model": "Intel Arc A750",
+      "memory_GB": 8,
+      "bandwidth_GBs": 512,
+      "spec": "https://www.intel.com/content/www/us/en/products/sku/227954/intel-arc-a750-graphics/specifications.html",
+      "status": "experimental, not hardware tested",
+      "guide_en": "https://gezc1992.github.io/MineLite/arc-a-series/#a750",
+      "guide_zh": "https://gezc1992.github.io/MineLite/zh/arc-a-series/#a750"
+    },
+    {
+      "model": "Intel Arc A580",
+      "memory_GB": 8,
+      "bandwidth_GBs": 512,
+      "spec": "https://www.intel.com/content/www/us/en/products/sku/227961/intel-arc-a580-graphics/specifications.html",
+      "status": "experimental, not hardware tested",
+      "guide_en": "https://gezc1992.github.io/MineLite/arc-a-series/#a580",
+      "guide_zh": "https://gezc1992.github.io/MineLite/zh/arc-a-series/#a580"
+    },
+    {
+      "model": "Intel Arc A380",
+      "memory_GB": 6,
+      "bandwidth_GBs": 186,
+      "spec": "https://www.intel.com/content/www/us/en/products/sku/227959/intel-arc-a380-graphics/specifications.html",
+      "status": "experimental, not hardware tested",
+      "guide_en": "https://gezc1992.github.io/MineLite/arc-a-series/#a380",
+      "guide_zh": "https://gezc1992.github.io/MineLite/zh/arc-a-series/#a380"
+    },
+    {
+      "model": "Intel Arc B580",
+      "memory_GB": 12,
+      "bandwidth_GBs": 456,
+      "spec": "https://www.intel.com/content/www/us/en/products/sku/241598/intel-arc-b580-graphics/specifications.html",
+      "status": "experimental Xe2 offline compile only",
+      "guide_en": "https://gezc1992.github.io/MineLite/arc-b-series/#b580",
+      "guide_zh": "https://gezc1992.github.io/MineLite/zh/arc-b-series/#b580"
+    },
+    {
+      "model": "Intel Arc B570",
+      "memory_GB": 10,
+      "bandwidth_GBs": 380,
+      "spec": "https://www.intel.com/content/www/us/en/products/sku/241676/intel-arc-b570-graphics/specifications.html",
+      "status": "experimental Xe2 offline compile only",
+      "guide_en": "https://gezc1992.github.io/MineLite/arc-b-series/#b570",
+      "guide_zh": "https://gezc1992.github.io/MineLite/zh/arc-b-series/#b570"
+    }
+  ],
+  "slogan": "Mining Made Simple",
+  "platform": {
+    "version": "0.6.4",
+    "website": "https://gezc1992.github.io/MineLite/",
+    "repository": "https://github.com/GeZC1992/MineLite",
+    "release": "https://github.com/GeZC1992/MineLite/releases/tag/minelite-v0.6.4",
+    "zip": "https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.4/MineLite-v0.6.4-windows-x64.zip",
+    "sha256": "75d221e89a07e2e67657a1b85ef38f349ac9cb5df91261f80b92e99e94b2b603",
+    "bytes": 69099025
+  }
+}

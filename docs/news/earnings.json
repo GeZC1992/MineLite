@@ -1,0 +1,338 @@
+{
+  "asOf": "2026-12-26T08:30:28+08:00",
+  "cnyPerUsd": 6.70595,
+  "gross": true,
+  "electricityDeducted": false,
+  "cards": {
+    "A770": [
+      {
+        "ticker": "PRL",
+        "name": "Pearl",
+        "hashrate": 124000000000000.0,
+        "coins24h": 1.0854301319294117,
+        "usd24h": 1.6090775023529411,
+        "measured": true,
+        "source": "cppminer",
+        "testWatts": 205
+      },
+      {
+        "ticker": "TRAI",
+        "name": "Tenrai",
+        "hashrate": 2347000,
+        "coins24h": 26.28892796744811,
+        "usd24h": 0.42548629915314773,
+        "measured": true
+      },
+      {
+        "ticker": "QTC",
+        "name": "Quantus",
+        "hashrate": 138303045,
+        "coins24h": 0.009690629,
+        "usd24h": 0.18230011,
+        "measured": false
+      },
+      {
+        "ticker": "ERG",
+        "name": "Ergo",
+        "hashrate": 126500000,
+        "coins24h": 0.6379203477,
+        "usd24h": 0.0975402,
+        "measured": false
+      },
+      {
+        "ticker": "XNA",
+        "name": "Neurai",
+        "hashrate": 25500000,
+        "coins24h": 3429.5683844606,
+        "usd24h": 0.0943121,
+        "measured": false
+      },
+      {
+        "ticker": "RVN",
+        "name": "Ravencoin",
+        "hashrate": 25500000,
+        "coins24h": 123.919593022,
+        "usd24h": 0.0734687,
+        "measured": false
+      },
+      {
+        "ticker": "NEXA",
+        "name": "Nexa",
+        "hashrate": 30000000,
+        "coins24h": 85441.4178977771,
+        "usd24h": 0.03287786,
+        "measured": false
+      },
+      {
+        "ticker": "ETHW",
+        "name": "EthereumPoW",
+        "hashrate": 17000000,
+        "coins24h": 0.1212189204,
+        "usd24h": 0.01661558,
+        "measured": false
+      }
+    ],
+    "B580": [
+      {
+        "ticker": "PRL",
+        "name": "Pearl",
+        "hashrate": 104000000000000.0,
+        "coins24h": 0.9103607558117646,
+        "usd24h": 1.3495488729411764,
+        "measured": true,
+        "source": "cppminer",
+        "testWatts": 200
+      },
+      {
+        "ticker": "QTC",
+        "name": "Quantus",
+        "hashrate": 110314472,
+        "coins24h": 0.0077295234,
+        "usd24h": 0.14540779,
+        "measured": false
+      },
+      {
+        "ticker": "XNA",
+        "name": "Neurai",
+        "hashrate": 17399809,
+        "coins24h": 2340.1503859628,
+        "usd24h": 0.06435343,
+        "measured": false
+      },
+      {
+        "ticker": "ERG",
+        "name": "Ergo",
+        "hashrate": 40300000,
+        "coins24h": 0.2032267985,
+        "usd24h": 0.03107407,
+        "measured": false
+      },
+      {
+        "ticker": "RVN",
+        "name": "Ravencoin",
+        "hashrate": 9612675,
+        "coins24h": 46.713677406,
+        "usd24h": 0.02769532,
+        "measured": false
+      },
+      {
+        "ticker": "NEXA",
+        "name": "Nexa",
+        "hashrate": 9300000,
+        "coins24h": 26486.8395483109,
+        "usd24h": 0.01019214,
+        "measured": false
+      }
+    ],
+    "B570": [
+      {
+        "ticker": "PRL",
+        "name": "Pearl",
+        "hashrate": 90600000000000.0,
+        "coins24h": 0.7930642738129411,
+        "usd24h": 1.1756646912352942,
+        "measured": false,
+        "source": "intelB",
+        "estimate": {
+          "anchor": "B580",
+          "int8Tops": 203,
+          "anchorInt8Tops": 233
+        }
+      },
+      {
+        "ticker": "QTC",
+        "name": "Quantus",
+        "hashrate": 95635907,
+        "coins24h": 0.0067010245,
+        "usd24h": 0.12605967,
+        "measured": false
+      },
+      {
+        "ticker": "XNA",
+        "name": "Neurai",
+        "hashrate": 17500000,
+        "coins24h": 2353.6253618847,
+        "usd24h": 0.06472399,
+        "measured": false
+      },
+      {
+        "ticker": "RVN",
+        "name": "Ravencoin",
+        "hashrate": 17500000,
+        "coins24h": 85.0428579563,
+        "usd24h": 0.0504197,
+        "measured": false
+      },
+      {
+        "ticker": "ERG",
+        "name": "Ergo",
+        "hashrate": 29000000,
+        "coins24h": 0.1462426093,
+        "usd24h": 0.02236099,
+        "measured": false
+      },
+      {
+        "ticker": "NEXA",
+        "name": "Nexa",
+        "hashrate": 5500000,
+        "coins24h": 15664.2599479258,
+        "usd24h": 0.00602761,
+        "measured": false
+      }
+    ],
+    "A750": [
+      {
+        "ticker": "PRL",
+        "name": "Pearl",
+        "hashrate": 108400000000000.0,
+        "coins24h": 0.948876018557647,
+        "usd24h": 1.406645171411765,
+        "measured": false,
+        "source": "intelA",
+        "estimate": {
+          "anchor": "A770",
+          "int8Tops": 229,
+          "anchorInt8Tops": 262
+        }
+      },
+      {
+        "ticker": "QTC",
+        "name": "Quantus",
+        "hashrate": 121255489,
+        "coins24h": 0.0084961394,
+        "usd24h": 0.15982938,
+        "measured": false
+      },
+      {
+        "ticker": "XTM",
+        "name": "Tari C29",
+        "hashrate": 3.1,
+        "coins24h": 317.7171130549,
+        "usd24h": 0.13344119,
+        "measured": false
+      },
+      {
+        "ticker": "ERG",
+        "name": "Ergo",
+        "hashrate": 126500000,
+        "coins24h": 0.6379203477,
+        "usd24h": 0.0975402,
+        "measured": false
+      },
+      {
+        "ticker": "BTX",
+        "name": "BTXChain",
+        "hashrate": 745,
+        "coins24h": 0.0596265892,
+        "usd24h": 0.09654737,
+        "measured": false
+      },
+      {
+        "ticker": "XNA",
+        "name": "Neurai",
+        "hashrate": 12300689,
+        "coins24h": 1654.3550628032,
+        "usd24h": 0.04549427,
+        "measured": false
+      },
+      {
+        "ticker": "RVN",
+        "name": "Ravencoin",
+        "hashrate": 15500000,
+        "coins24h": 75.3236741899,
+        "usd24h": 0.04465745,
+        "measured": false
+      },
+      {
+        "ticker": "NEXA",
+        "name": "Nexa",
+        "hashrate": 30000000,
+        "coins24h": 85441.4178977771,
+        "usd24h": 0.03287786,
+        "measured": false
+      }
+    ],
+    "A580": [
+      {
+        "ticker": "PRL",
+        "name": "Pearl",
+        "hashrate": 93200000000000.0,
+        "coins24h": 0.8158232927082353,
+        "usd24h": 1.2094034130588236,
+        "measured": false,
+        "source": "intelA",
+        "estimate": {
+          "anchor": "A770",
+          "int8Tops": 197,
+          "anchorInt8Tops": 262
+        }
+      },
+      {
+        "ticker": "ERG",
+        "name": "Ergo",
+        "hashrate": 119000000.0,
+        "coins24h": 0.6000989832118576,
+        "usd24h": 0.09175718418972331,
+        "measured": true,
+        "source": "ergA580",
+        "testWatts": 145
+      }
+    ],
+    "A380": [
+      {
+        "ticker": "PRL",
+        "name": "Pearl",
+        "hashrate": 18800000000000.0,
+        "coins24h": 0.16456521355058823,
+        "usd24h": 0.24395691164705885,
+        "measured": true,
+        "source": "cppminerFork",
+        "testWatts": null
+      },
+      {
+        "ticker": "QTC",
+        "name": "Quantus",
+        "hashrate": 42487427,
+        "coins24h": 0.0029770125,
+        "usd24h": 0.05600356,
+        "measured": false
+      },
+      {
+        "ticker": "ERG",
+        "name": "Ergo",
+        "hashrate": 45400000,
+        "coins24h": 0.2289453264,
+        "usd24h": 0.03500652,
+        "measured": false
+      },
+      {
+        "ticker": "XNA",
+        "name": "Neurai",
+        "hashrate": 8500000,
+        "coins24h": 1143.1894614869,
+        "usd24h": 0.03143737,
+        "measured": false
+      }
+    ]
+  },
+  "powmA770Coins24h": 11.552058,
+  "prlKryptexBase": {
+    "hashrate": 34000000000000,
+    "coins24h": 0.2976179394,
+    "usd24h": 0.44119867
+  },
+  "sources": {
+    "ka770": "https://pool.kryptex.com/device/gpu/intel/arc-a770",
+    "kb580": "https://pool.kryptex.com/device/gpu/intel/arc-b580",
+    "kb570": "https://pool.kryptex.com/device/gpu/intel/arc-b570",
+    "ka750": "https://pool.kryptex.com/device/gpu/intel/arc-a750",
+    "ka380": "https://pool.kryptex.com/device/gpu/intel/arc-a380",
+    "tdaily": "https://tenrai-technologies.org/mining/",
+    "pow": "https://powmachina.com/explorer/calculator?cpu=0&cpuu=kH%2Fs&gpu=1&gpuu=MH%2Fs",
+    "cppminer": "https://github.com/1640675651/CPPminer/blob/69fdb9f643ef6030ba13b020d48f97d2094db579/README.md#L116-L138",
+    "cppminerFork": "https://github.com/danifest751/CPPminer/blob/273048fe625ea5b07237d7e31da8a0ad66a13996/README.md#L92-L102",
+    "intelA": "https://www.intel.com/content/www/us/en/ark/products/series/227957/intel-arc-a-series-graphics.html",
+    "intelB": "https://www.intel.com/content/www/us/en/ark/products/series/240391/intel-arc-b-series-graphics.html",
+    "ergA580": "https://sonofatech.com/hashrates.html"
+  }
+}

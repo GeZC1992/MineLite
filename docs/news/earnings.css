@@ -1,0 +1,54 @@
+#earnings{margin:22px 0 38px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px 26px 0;font-variant-numeric:tabular-nums;color:var(--ink)}
+#earnings .grtop,.grbar,.grfoot{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+#grtitle{font-size:24px;margin:0}
+.grstamp,.grstamp time,.grfoot,.grbar{color:var(--dim);font-size:14px}
+.grstamp span{color:#ffbb87}
+.grtabs{display:flex;gap:8px;margin:18px 0 12px}
+#earnings button{font:600 15px/1.25 "Segoe UI","Microsoft YaHei",sans-serif;cursor:pointer;border:0;padding:9px 17px;color:#d1d5dc;background:#24272c;border-radius:8px}
+#earnings button:hover{background:#36393f;color:white}
+#earnings button:focus-visible,#earnings summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+#earnings button[aria-pressed=true]{background:var(--accent);color:#160e0a}
+.grrow{display:grid;align-items:center;grid-template-columns:1.48fr 1.12fr 1fr 1fr 1fr;border-bottom:1px solid var(--line);gap:6px;line-height:1.3;min-height:48px;text-align:right;font-size:16px}
+.grrow>:first-child{display:flex;align-items:center;text-align:left;gap:11px}
+.grrow i,.grrow em,.grhead{color:var(--dim);font-size:14px;font-style:normal}
+.grrow i{font:13px var(--mono);color:#969da9}
+.grrow strong{font-size:18px;color:#65e1cd}
+.grrow small{font-size:12px;color:#ffb58d;margin-left:6px}
+.grhead{min-height:40px}
+.grrow small.grest{color:#bfafff;font-weight:600}
+.grshort .grrow:nth-child(n+5){display:none}
+.grbar{padding:12px 0;min-height:54px}
+#earnings .grmore{color:#ffac84;background:none;padding:5px 1px;font-size:14px}
+#earnings .grmore:after{content:" ↓"}
+#earnings .grmore[aria-expanded=true]:after{content:" ↑"}
+.grfoot{border-top:1px solid var(--line);position:relative;min-height:50px}
+.grfoot details{border:0}
+.grfoot summary{font-size:14px;padding:10px 0;color:#d2d6da;gap:7px;justify-content:start}
+.grfoot summary:after{font-size:18px}
+.grfoot details[open]{width:100%}
+.grfoot:has(details[open]){padding-top:12px;gap:0}
+.grfoot p{padding-bottom:14px;font-size:14px}
+.grlinks a{display:inline-block;margin:0 4px;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:920px){.grrow em{display:none}.grrow{grid-template-columns:1fr 1.35fr 1fr 1fr 1fr}.grrow small{display:block}.grbar{gap:5px 14px}}
+@media(max-width:720px){
+ #earnings{margin:16px 0 26px;padding:16px 14px 0;border-radius:12px}
+ #grtitle{font-size:21px}
+ #earnings .grtop,.grfoot{gap:3px 16px}
+ .grtabs{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin:14px 0 7px}
+ #earnings .grtabs button{font-size:14px;padding:10px 0}
+ .grrow{grid-template-columns:1fr 1.15fr 1fr 1fr;font-size:14px;gap:3px;min-height:54px}
+ .grrow>:first-child{display:block;grid-column:1;grid-row:1}
+ .grrow>:nth-child(2){grid-row:2;grid-column:1;font-size:11px;color:var(--dim);text-align:left;padding-bottom:6px;white-space:nowrap}
+ .grrow:not(.grhead)>:first-child{padding-top:6px}
+ .grrow:not(.grhead)>:nth-child(n+3){grid-row:1/3}
+ .grrow strong{font-size:15px}
+ .grrow i,.grhead>:nth-child(2){display:none}
+ .grrow small{display:block;margin:1px 0 0;font-size:11px;line-height:1.2}
+ .grhead,.grstamp,.grstamp time,.grbar,.grfoot{font-size:13px}
+ .grhead{min-height:36px}
+ .grfoot{padding:10px 0 0}
+ .grfoot summary{padding:5px 0 10px}
+ .grbar{align-items:start;flex-direction:column;gap:6px}
+}
+@media(max-width:480px){#earnings{margin-left:-2.5vw;margin-right:-2.5vw;padding-inline:11px}.grrow{font-size:13px}.grrow strong{font-size:14px}}
+@media(max-width:365px){.grrow,.grhead,.grrow strong{font-size:12px}.grrow>:nth-child(2){font-size:10px}.grrow{gap:1px}#earnings .grtabs button{font-size:12px}}

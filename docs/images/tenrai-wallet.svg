@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" fill="none">
+<defs>
+<radialGradient id="amb"><stop stop-color="#8c4024"/><stop offset="1" stop-color="#231917"/></radialGradient>
+<linearGradient id="lid" x2="1" y2="1"><stop stop-color="#ffb071"/><stop offset=".45" stop-color="#f57738"/><stop offset="1" stop-color="#a63a1e"/></linearGradient>
+<linearGradient id="lock" x2=".7" y2="1"><stop stop-color="#5f3128"/><stop offset="1" stop-color="#2e1a18"/></linearGradient>
+<pattern id="grid" width="64" height="36" patternUnits="userSpaceOnUse"><path d="M0 0 64 36M64 0 0 36" stroke="#feb079" opacity=".11"/></pattern>
+<g id="line" stroke="#d47044"><path d="m0 35 144 81h55M0 53l127 71h72M0 274l100-56h86M50 357l140-79h43M45 160h82l37-20h50"/><path d="M0 321l149-84h52M142 0l64 36" stroke="#ff9a58" stroke-width="2"/><g fill="#ffb37d" stroke="none"><circle cx="144" cy="116" r="3"/><circle cx="149" cy="237" r="4"/><circle cx="45" cy="160" r="3"/><circle cx="206" cy="36" r="4"/></g></g>
+</defs>
+<path fill="url(#amb)" d="M0 0h600v360H0z"/><path fill="url(#grid)" d="M0 0h600v360H0z"/><use href="#line"/><use href="#line" transform="translate(600) scale(-1 1)"/>
+<g transform="translate(300 185) rotate(-9)" stroke-linejoin="round">
+<rect x="-131" y="-92" width="245" height="177" rx="25" fill="#54261d" stroke="#ff925e" stroke-width="3"/>
+<g transform="rotate(-10)"><rect x="-89" y="-125" width="190" height="98" rx="10" fill="#ffc59d" stroke="#fff0d8" stroke-width="2"/><path d="M-89-103h190" stroke="#773623" stroke-width="13"/></g>
+<rect x="-104" y="-89" width="196" height="87" rx="12" fill="url(#lock)" stroke="#ff9357" stroke-width="2"/>
+<rect x="-131" y="-65" width="262" height="168" rx="21" fill="url(#lid)" stroke="#ffbb89" stroke-width="3"/>
+<rect x="-122" y="-56" width="244" height="150" rx="17" stroke="#ffe0c2" stroke-dasharray="4 5" opacity=".72"/>
+<path d="m-88-1 43-21L-2-1l-43 22zM-88 18l43 22 43-22M-88 37l43 22 43-22" stroke="#4d2017" stroke-width="6" stroke-linecap="round"/>
+<path d="M139-13H79a30 30 0 1 0 0 60h60z" fill="url(#lock)" stroke="#ffb07b" stroke-width="3"/>
+<circle cx="79" cy="17" r="11" fill="#ffae6e" stroke="#ffdab1" stroke-width="2"/></g>
+<path d="M30 24h20m-20 0v20M570 24h-20m20 0v20M30 336h20m-20 0v-20M570 336h-20m20 0v-20" stroke="#f3976b" opacity=".72"/>
+</svg>
