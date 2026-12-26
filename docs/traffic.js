@@ -16,7 +16,7 @@
   } catch { if (owner) return; }
   if (navigator.webdriver || navigator.globalPrivacyControl || navigator.doNotTrack === '1') return;
   const page = location.pathname.replace(/^\/MineLite\//,'').replace(/index\.html$/,'');
-  if (!/^(zh\/)?((benchmarks|powm|trai|rqt|arc-a-series|arc-b-series|news(?:\/[a-z0-9-]+)?)\/)?$/.test(page)) return;
+  if (!/^(zh\/)?((benchmarks|powm|trai|rqt|prl|arc-a-series|arc-b-series|news(?:\/[a-z0-9-]+)?)\/)?$/.test(page)) return;
   let source = 'direct';
   try {
     const ref = document.referrer && new URL(document.referrer);
@@ -42,7 +42,7 @@
     const link = e.target.closest('a[href]');
     if (!link || link.hostname !== 'github.com') return;
     if (!/^\/GeZC1992\/MineLite\/releases\/download\/[^/]+\/MineLite-v[0-9.]+-windows-x64\.zip$/i.test(link.pathname)) return;
-    const guide = page.match(/(?:^|\/)(powm|trai|rqt)\/$/);
+    const guide = page.match(/(?:^|\/)(powm|trai|rqt|prl)\/$/);
     record(guide ? guide[1].toUpperCase() : 'MineLite');
 
   }

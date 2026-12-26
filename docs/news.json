@@ -267,7 +267,7 @@
         ],
         [
           "从测速切到联网前",
-          "完整解压 ZIP，保留 runtime 文件夹。停止目标卡上的其他任务，再打开外层 EXE。离线测速不需要钱包，也不会产生收益。换版本作对照时，保持同一张卡、同一功耗上限和风扇策略。",
+          "旧版分币安装包使用 runtime 文件夹。当前统一版请完整解压 ZIP，保留 engines 文件夹，打开顶层的 MineLite.exe。停止目标卡上的其他任务，再打开外层 EXE。离线测速不需要钱包，也不会产生收益。换版本作对照时，保持同一张卡、同一功耗上限和风扇策略。",
           {
             "note": "TRAI 和 POWM 分别使用各自主网的公开收款地址。RQT 只连接测试网，填写公开 Key Hash。联网计算收取 1% 开发者费，金额以对应网络或矿池结算为准。"
           }
@@ -305,7 +305,7 @@
         ],
         [
           "Before switching to online work",
-          "Extract the entire ZIP and keep the runtime folder. Stop competing jobs on the selected card before opening the top-level EXE. Offline tests need no wallet and earn no coins. When comparing versions, hold the GPU, power limit and fan policy constant.",
+          "The earlier coin-specific packages used a runtime folder. For the unified app, extract the entire ZIP, keep the engines folder and open the top-level MineLite.exe. Stop competing jobs on the selected card before opening the top-level EXE. Offline tests need no wallet and earn no coins. When comparing versions, hold the GPU, power limit and fan policy constant.",
           {
             "note": "TRAI and POWM use public receiving addresses for their respective mainnets. RQT uses a public Key Hash on testnet only. Online work includes a 1% developer fee. Check the relevant network or pool for settlement."
           }

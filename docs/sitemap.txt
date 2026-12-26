@@ -12,6 +12,8 @@ https://gezc1992.github.io/MineLite/arc-a-series/
 https://gezc1992.github.io/MineLite/arc-b-series/
 https://gezc1992.github.io/MineLite/zh/arc-a-series/
 https://gezc1992.github.io/MineLite/zh/arc-b-series/
+https://gezc1992.github.io/MineLite/prl/
+https://gezc1992.github.io/MineLite/zh/prl/
 https://gezc1992.github.io/MineLite/zh/news/
 https://gezc1992.github.io/MineLite/zh/news/tenrai-wallet-0-1-8/
 https://gezc1992.github.io/MineLite/zh/news/powmachina-1-0-5/
