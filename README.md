@@ -1,8 +1,8 @@
-# MineLite Platform · 0.6.4
+# MineLite Platform · 0.6.5
 
-Windows x64 · [Website](https://gezc1992.github.io/MineLite/) · [Download](https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.4/MineLite-v0.6.4-windows-x64.zip) · [简体中文](#中文说明)
+Windows x64 · [Website](https://gezc1992.github.io/MineLite/) · [Download](https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.5/MineLite-v0.6.5-windows-x64.zip) · [简体中文](#中文说明)
 
-Extract the entire ZIP and run **MineLite.exe** from the top-level folder. Keep the four original miner folders under **engines**. Opening the app only detects your GPUs. Benchmarking and mining both require confirmation.
+Extract the entire ZIP and run **MineLite.exe** from the top-level folder. Keep the four miner folders under **engines**. Opening the app only detects your GPUs. Benchmarking and mining both require confirmation.
 
 **Language** defaults to English on first launch. Select **中文** in the upper-right corner to switch to Simplified Chinese, or **EN** to switch back. MineLite saves your choice immediately in %LOCALAPPDATA%\MineLite\platform-language.txt for your Windows account and restores it on the next launch. The standalone miners keep their own preferences.
 
@@ -16,7 +16,7 @@ The old POWM update channel now delivers the unified app. The compatibility ZIP 
 
 1. Stop any external miner and automatic restart task using the GPU you intend to select. MineLite can read an existing PRL job's status but cannot stop it. Avoid running two power controllers on the same GPU.
 2. Select one or both GPUs. Click the ticker in the header to choose TRAI, POWM, RQT or PRL. This build supports the tested Arc A770 and RTX 4080 configurations. MineLite checks PCI device identity, package integrity and GPU availability before starting. Adjust the power limit if needed. Double-click its label to reset it.
-3. **Benchmark** runs real GPU work offline, one GPU at a time. Allow about 50 seconds per GPU for TRAI, POWM or RQT and 47 seconds for PRL. No wallet, pool connection, coins or developer fees are involved. PRL uses a fixed offline test job. On NVIDIA, the benchmark uses CPPminer CUDA while mining uses SRBMiner, so their reported rates are not directly comparable.
+3. **Benchmark** runs real GPU work offline, one GPU at a time. Allow about 50 seconds per card (47 for PRL). NVIDIA POWM may need up to 120 seconds including warm-up. No wallet, pool connection, coins or developer fees are involved. PRL uses a fixed offline test job. On NVIDIA, the benchmark uses CPPminer CUDA while mining uses SRBMiner, so their reported rates are not directly comparable.
 4. **Start mining** connects to a pool, consumes electricity and applies the fees below. Check the coin, network, GPUs, limits, payout ID and fees before confirming. Use only a public payout ID you control. **RQT is testnet only.** Select **Start testnet** and enter the public 64-character hexadecimal Key Hash from the wallet's Receive page. Never enter a private key or recovery phrase.
 5. Changing the selected coin leaves running jobs alone. You can start a different coin on an idle GPU. **Stop** ends only jobs for the displayed coin started in this window. Open **Guide** to stop a single GPU. When closing, allow time for workers to exit and power limits to be restored. If recovery fails, inspect the driver settings before restarting. Keep the recovery record until you have resolved the issue.
 
@@ -34,9 +34,13 @@ Use only where permitted. You are responsible for local rules, upstream terms an
 | POWM | stratum-1.powmachina.com:7699 over unencrypted TCP | MineLite 1% |
 | RQT | pool.requant.network:19340 over unencrypted HTTP, testnet only | MineLite 1% on testnet |
 | PRL Intel | CPPminer oneDNN, prl-hk.kryptex.network:7048 over unencrypted TCP by default | MineLite 1% |
-| PRL NVIDIA | Your own original SRBMiner 3.9.5, same default pool | MineLite 0%, upstream PearlHash 2% |
+| PRL NVIDIA | Your own original SRBMiner 4.0.0, same default pool | MineLite 1%, upstream PearlHash 2% |
 
-Pool fees are separate. Each engine applies its own fee policy once. TRAI, POWM and RQT retain their original online policy checks. An unavailable service, invalid signature or expired configuration can prevent mining. PRL supports compatible TCP pools, but estimates may not apply to other pools. SRBMiner is not bundled. If prompted, select the installed original executable. Only the pinned 3.9.5 file fingerprint is supported.
+**Every live route, including RQT testnet, has one MineLite developer fee of 1%.** Benchmarking is free. The amount is based on work or time, so it will not equal exactly 1% of any short payout. Pool fees are separate. The bundled engines keep their existing 1% allocation. Bundled TRAI, POWM and RQT retain their signed online policy checks. An unavailable service, invalid signature or expired configuration can prevent mining. PRL supports compatible TCP pools, but estimates may not apply to other pools. For NVIDIA PRL, install the original [SRBMiner 4.0.0](https://github.com/doktor83/SRBMiner-Multi/releases/tag/4.0.0) separately and select its verified **SRBMiner-MULTI.exe** when prompted. The separate 2% upstream fee for PearlHash still applies. Both payout methods have the same fees.
+
+**Optional TRAI engine for NVIDIA** · Extract the complete original [suprminer 1.9.120 Windows NVIDIA archive](https://github.com/ocminer/suprminer/releases/tag/v1.9.120) into a **suprminer** subfolder beside the launcher. Keep its DLLs alongside **suprminer-neptune.exe**. Restart MineLite. Check the engine name before starting. Only a single verified NVIDIA device and the pinned EXE are accepted. To use the bundled OpenCL engine again, close the app and move this folder away. Benchmarks always use the bundled engine. Neither external engine is included in the ZIP.
+
+For external engines, MineLite saves active time by GPU and coin on this PC. After 99 minutes of connected user mining with a current rate, it stops the user job, runs one developer window of up to 60 seconds (including startup), then reconnects to your pool with your original payout ID. You can stop either phase. No fee job runs when the app is idle, and interrupted windows are not replayed. The PRL developer window uses the default Kryptex pool. Reconnection can take extra time. Developer rates and shares are excluded from your counters.
 
 Payout entries stay in memory by coin for the current session. The app sends them to its host over standard input. Some engines, including SRBMiner, can expose public payout IDs in process arguments. Pools can see your IP address, public payout ID and worker name. Keep raw logs, user folders, keys and sensitive screenshots private. Engines may create configuration files, caches and logs. Protect the POWM finality key separately.
 
@@ -59,16 +63,16 @@ Quotes convert measured work to estimates. GPU model averages never fill missing
 
 ## Verification
 
-The build checks the four original ZIP hashes and their manifests. Before starting, MineLite checks the selected package and device again. Engines have separate runtime folders. NVIDIA monitoring uses NVML and NVAPI. The Intel controller applies limits and MineLite independently checks PL1. On stop, MineLite asks the host to exit, checks the session's Windows Job Object and restores power limits after the process tree drains. Power loss, forced termination, driver faults or external changes can interrupt recovery.
+The build checks four base archives and their manifests, then pins the MineLite build of PowMachina 1.0.7 and the matching upstream CUDA plugin. Before starting, MineLite checks the selected package and device again. Engines have separate runtime folders. NVIDIA monitoring uses NVML and NVAPI. The Intel controller applies limits and MineLite independently checks PL1. On stop, MineLite asks the host to exit, checks the session's Windows Job Object and restores power limits after the process tree drains. Power loss, forced termination, driver faults or external changes can interrupt recovery.
 
 
 ---
 
 ## 中文说明
 
-**MineLite Platform · 0.6.4**
+**MineLite Platform · 0.6.5**
 
-Windows x64。请完整解压，打开最外层 MineLite.exe。四个原版运行目录必须与主程序一同保留。打开窗口只会识别显卡，测速和挖矿均须明确确认。
+Windows x64。请完整解压，打开最外层 MineLite.exe。四个引擎运行目录必须与主程序一同保留。打开窗口只会识别显卡，测速和挖矿均须明确确认。
 
 首次启动默认显示英文。点击右上角 **中文** 切换到简体中文，点击 **EN** 切回英文。程序会立即保存选择，下次打开时沿用。语言设置保存在当前 Windows 用户的 %LOCALAPPDATA%\MineLite\platform-language.txt，独立矿工的语言不受影响。
 
@@ -82,7 +86,7 @@ Windows x64。请完整解压，打开最外层 MineLite.exe。四个原版运�
 
 1. 先停用同卡外部任务和自动守护程序。正在运行的日常 PRL 任务只读观察，平台不会替你停止其他程序。若旧任务自动恢复，请先处理相应计划任务。不要让两套控制软件同时调节同一张卡。
 2. 勾选显卡，点击标题中的币名切换 TRAI、POWM、RQT 或 PRL。仅支持当前已核对的 A770、RTX 4080 路线。按 PCI 选择设备，映射不唯一、原包校验失败或存在占用时拒绝启动。勾选后可调功耗，双击标签恢复本次默认值。
-3. **离线测速** 使用真实显卡计算。前三币每张卡约 50 秒，PRL 约 47 秒。多卡按顺序执行。无需钱包，不连接矿池、不产币、不收开发者费。PRL 使用原版离线固定测试任务，报告来自实际执行和计时。NVIDIA 测速用 CPPminer CUDA，联网仅用 SRBMiner，二者不可直接视作同一引擎。
+3. **离线测速** 使用真实显卡计算。每张卡通常约 50 秒，PRL 约 47 秒。NVIDIA 跑 POWM 含预热最多约 120 秒。多卡按顺序执行。无需钱包，不连接矿池、不产币、不收开发者费。PRL 使用原版离线固定测试任务，报告来自实际执行和计时。NVIDIA 测速用 CPPminer CUDA，联网仅用 SRBMiner，二者不可直接视作同一引擎。
 4. **开始挖矿** 会真实连接矿池、消耗电力并按原版规则计费。确认币种、网络、显卡、功耗、收款信息和费率后再启动。仅填写本人控制的公开收款信息。**RQT 仅接测试网**，填写收款页上 64 个十六进制字符的公开 Key Hash，不能填私钥。
 5. 切币不会结束已有任务。可选另一张空闲卡启动不同币种。**停止任务** 只停止当前币种在本窗口创建的任务。也可以在 **说明** 中单独停止某张卡。退出时等待所属进程结束与功耗恢复。遇到恢复警告请先检查驱动设置，不要手动删除恢复记录后强行重启。
 
@@ -100,9 +104,13 @@ Windows x64。请完整解压，打开最外层 MineLite.exe。四个原版运�
 | POWM | stratum-1.powmachina.com:7699，明文 TCP | MineLite 1% |
 | RQT | pool.requant.network:19340，明文 HTTP，仅测试网 | MineLite 1%，测试网 |
 | PRL Intel | CPPminer oneDNN，默认 prl-hk.kryptex.network:7048，明文 TCP | MineLite 1% |
-| PRL NVIDIA | 用户本机原版 SRBMiner 3.9.5，默认同上 | MineLite 0%，上游 PearlHash 2% |
+| PRL NVIDIA | 用户本机原版 SRBMiner 4.0.0，默认同上 | MineLite 1%，上游 PearlHash 2% |
 
-矿池费另计，费用由原引擎执行，平台不二次分配。前三项保留原版联网策略验证，服务不可用、签名校验失败或配置过期可能导致无法开挖。PRL 可指定原版支持的 TCP 矿池，使用其他矿池时估值不一定适用。SRBMiner 不随包提供，第一次启动可能要求选择已安装的原版 EXE。只验证 3.9.5 指定文件指纹。
+**所有联网挖矿路线均收取一次 MineLite 1% 开发者费，含 RQT 测试网。** 离线测速免费。按工作量或运行时间分配，短期实际到账比例会有波动。矿池费另计。内置引擎保留原有 1% 分配，内置 TRAI、POWM 和 RQT 保留签名策略验证，服务不可用、签名校验失败或配置过期可能导致无法开挖。PRL 可指定原版支持的 TCP 矿池，使用其他矿池时估值不一定适用。NVIDIA 挖 PRL 需单独安装原版 [SRBMiner 4.0.0](https://github.com/doktor83/SRBMiner-Multi/releases/tag/4.0.0)，按提示选择 **SRBMiner-MULTI.exe** 进行文件校验。上游 PearlHash 另收 2%，两种收款方式费率相同。
+
+**TRAI 可选 NVIDIA 引擎** · 将 [suprminer 1.9.120 官方 Windows NVIDIA 版](https://github.com/ocminer/suprminer/releases/tag/v1.9.120) 完整解压到启动器同级的 **suprminer** 子目录，保留 **suprminer-neptune.exe** 和原有 DLL。重启 MineLite，启动前检查引擎名称。仅支持单张 NVIDIA 显卡和指定指纹的 EXE。关闭程序后移走该文件夹即可恢复内置 OpenCL 引擎。离线测速始终使用内置引擎。两个外部引擎都不随包分发。
+
+外部引擎按显卡和币种在本机累计有效时长。连接矿池且有近期算力读数的用户挖矿时间累计满 99 分钟后，程序先停下用户任务，再启动最长 60 秒的开发者任务（含启动时间），随后恢复原矿池与用户收款标识。任何阶段都可停止。空闲时不会运行，提前停止不追扣。PRL 开发者任务使用默认 Kryptex 矿池。重新连接会产生额外等待，开发者算力和份额不计入用户统计。
 
 收款输入按币保留在当前程序内存中。程序与宿主间使用标准输入传递，个别原版引擎如 SRBMiner 最终会使用公开地址作为进程参数。矿池可见 IP、公开收款标识与矿机名。不要公开原始日志、用户目录、密钥或敏感截图。原引擎可能写入自己的配置、缓存和日志，POWM 的 finality 密钥需单独保管。
 
@@ -123,4 +131,4 @@ Windows x64。请完整解压，打开最外层 MineLite.exe。四个原版运�
 
 ## 验证
 
-构建时检查四个原始 ZIP 的 SHA-256 及包内清单，运行前复核对应文件和设备。引擎目录互相隔离。NVIDIA 使用 NVML、NVAPI 核对功耗与关键温度，Intel 由原版控制器写功耗、平台独立核实 PL1。停止采用宿主正常退出和本次任务的 Windows Job Object，确认进程树排空后恢复。意外断电、系统强制终止、驱动故障或外部并发修改时不保证自动恢复。
+构建时核对四个基础包，并单独核验基于 PowMachina 1.0.7 构建的主程序与同版本官方 CUDA 插件。运行前复核对应文件和设备。引擎目录互相隔离。NVIDIA 使用 NVML、NVAPI 核对功耗与关键温度，Intel 由原版控制器写功耗、平台独立核实 PL1。停止采用宿主正常退出和本次任务的 Windows Job Object，确认进程树排空后恢复。意外断电、系统强制终止、驱动故障或外部并发修改时不保证自动恢复。
