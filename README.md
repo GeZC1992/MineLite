@@ -1,6 +1,6 @@
-# MineLite Platform · 0.6.5
+# MineLite Platform · 0.6.6
 
-Windows x64 · [Website](https://gezc1992.github.io/MineLite/) · [Download](https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.5/MineLite-v0.6.5-windows-x64.zip) · [简体中文](#中文说明)
+Windows x64 · [Website](https://gezc1992.github.io/MineLite/) · [Download](https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.6/MineLite-v0.6.6-windows-x64.zip) · [简体中文](#中文说明)
 
 Extract the entire ZIP and run **MineLite.exe** from the top-level folder. Keep the four miner folders under **engines**. Opening the app only detects your GPUs. Benchmarking and mining both require confirmation.
 
@@ -12,11 +12,26 @@ The old POWM update channel now delivers the unified app. The compatibility ZIP 
 
 **Update** checks GitHub for a newer stable version. The optional daily check prompts only when idle. Installation requires confirmation, verifies the release SHA-256 and extracts to a new sibling folder. These Windows binaries are unsigned. Verify the ZIP before running it.
 
+## GPU compatibility
+
+| GPU family | Selectable coins with a compatible driver |
+|---|---|
+| Intel Arc desktop A380, A580, A750, A770, B570, B580 | TRAI, POWM, RQT testnet and PRL |
+| GeForce GTX 16 and RTX 20, 30, 40, 50 (including recognized laptop names) | TRAI, POWM, RQT testnet and PRL |
+| GeForce GTX 1050–1080 Ti | Built-in TRAI only |
+
+The table describes software eligibility. Physical trials were limited to desktop Arc A770 16 GB and RTX 4080 16 GB. Other cards, including RTX 4080 SUPER, laptop variants and Xe2, require local verification. Start with the free offline benchmark. Available VRAM, compute capabilities, PCI identity, temperature sensors and driver support can limit a particular engine. Intel integrated graphics, Arc mobile / Pro, A310 and AMD are outside this release.
+
+- Use Windows x64 with .NET Framework 4.8 and the vendor's full graphics driver with OpenCL. Use NVIDIA 580 or newer for the CUDA routes. On an older detected NVIDIA branch, only TRAI is offered. If a runtime is missing after full extraction, see [Microsoft's x64 Visual C++ runtime](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170).
+- NVIDIA power defaults respect the driver range and current limit. A fixed limit stays driver-managed. On new models with limited secondary sensors the confirmation shows a reduced 75 °C core stop. Missing core readings block the job. Do not continue if cooling or telemetry is unreliable.
+- PRL verifies the GPU by PCI and UUID on NVIDIA. On systems with multiple NVIDIA GPUs, TRAI uses the bundled engine. Identical Intel models cannot run PRL or RQT where the engine cannot identify them uniquely. Stop other jobs on the selected hardware first.
+- For NVIDIA PRL mining, install [original SRBMiner 4.0.0](https://github.com/doktor83/SRBMiner-Multi/releases/tag/4.0.0) separately. MineLite checks for it before asking for your payout ID. The built-in PRL benchmark needs no SRBMiner. One retry is allowed only if the RQT pool explicitly fails to provide the first job, after the previous process and power settings have been restored.
+
 ## Getting started
 
 1. Stop any external miner and automatic restart task using the GPU you intend to select. MineLite can read an existing PRL job's status but cannot stop it. Avoid running two power controllers on the same GPU.
-2. Select one or both GPUs. Click the ticker in the header to choose TRAI, POWM, RQT or PRL. This build supports the tested Arc A770 and RTX 4080 configurations. MineLite checks PCI device identity, package integrity and GPU availability before starting. Adjust the power limit if needed. Double-click its label to reset it.
-3. **Benchmark** runs real GPU work offline, one GPU at a time. Allow about 50 seconds per card (47 for PRL). NVIDIA POWM may need up to 120 seconds including warm-up. No wallet, pool connection, coins or developer fees are involved. PRL uses a fixed offline test job. On NVIDIA, the benchmark uses CPPminer CUDA while mining uses SRBMiner, so their reported rates are not directly comparable.
+2. Select one or both GPUs. Click the ticker in the header to choose TRAI, POWM, RQT or PRL. MineLite checks PCI device identity, package integrity and GPU availability before starting. Adjust the power limit if needed. Double-click its label to reset it.
+3. **Benchmark** runs real GPU work offline, one GPU at a time. Allow about 50 seconds per card (47 for PRL). The NVIDIA POWM benchmark allows up to 120 seconds including warm-up. Live pool startup can take longer. A connected timer means the pool has responded and the first rate is pending. No wallet, pool connection, coins or developer fees are involved. PRL uses a fixed offline test job. On NVIDIA, the benchmark uses CPPminer CUDA while mining uses SRBMiner, so their reported rates are not directly comparable.
 4. **Start mining** connects to a pool, consumes electricity and applies the fees below. Check the coin, network, GPUs, limits, payout ID and fees before confirming. Use only a public payout ID you control. **RQT is testnet only.** Select **Start testnet** and enter the public 64-character hexadecimal Key Hash from the wallet's Receive page. Never enter a private key or recovery phrase.
 5. Changing the selected coin leaves running jobs alone. You can start a different coin on an idle GPU. **Stop** ends only jobs for the displayed coin started in this window. Open **Guide** to stop a single GPU. When closing, allow time for workers to exit and power limits to be restored. If recovery fails, inspect the driver settings before restarting. Keep the recovery record until you have resolved the issue.
 
@@ -38,7 +53,7 @@ Use only where permitted. You are responsible for local rules, upstream terms an
 
 **Every live route, including RQT testnet, has one MineLite developer fee of 1%.** Benchmarking is free. The amount is based on work or time, so it will not equal exactly 1% of any short payout. Pool fees are separate. The bundled engines keep their existing 1% allocation. Bundled TRAI, POWM and RQT retain their signed online policy checks. An unavailable service, invalid signature or expired configuration can prevent mining. PRL supports compatible TCP pools, but estimates may not apply to other pools. For NVIDIA PRL, install the original [SRBMiner 4.0.0](https://github.com/doktor83/SRBMiner-Multi/releases/tag/4.0.0) separately and select its verified **SRBMiner-MULTI.exe** when prompted. The separate 2% upstream fee for PearlHash still applies. Both payout methods have the same fees.
 
-**Optional TRAI engine for NVIDIA** · Extract the complete original [suprminer 1.9.120 Windows NVIDIA archive](https://github.com/ocminer/suprminer/releases/tag/v1.9.120) into a **suprminer** subfolder beside the launcher. Keep its DLLs alongside **suprminer-neptune.exe**. Restart MineLite. Check the engine name before starting. Only a single verified NVIDIA device and the pinned EXE are accepted. To use the bundled OpenCL engine again, close the app and move this folder away. Benchmarks always use the bundled engine. Neither external engine is included in the ZIP.
+**Optional TRAI engine for NVIDIA** · Extract the complete original [suprminer 1.9.120 Windows NVIDIA archive](https://github.com/ocminer/suprminer/releases/tag/v1.9.120) into a **suprminer** subfolder beside the launcher. Keep its DLLs alongside **suprminer-neptune.exe**. Restart MineLite. Check the engine name before starting. This option is limited to one verified NVIDIA device and the pinned EXE. To use the bundled OpenCL engine again, close the app and move this folder away. Benchmarks always use the bundled engine. Neither external engine is included in the ZIP.
 
 For external engines, MineLite saves active time by GPU and coin on this PC. After 99 minutes of connected user mining with a current rate, it stops the user job, runs one developer window of up to 60 seconds (including startup), then reconnects to your pool with your original payout ID. You can stop either phase. No fee job runs when the app is idle, and interrupted windows are not replayed. The PRL developer window uses the default Kryptex pool. Reconnection can take extra time. Developer rates and shares are excluded from your counters.
 
@@ -70,7 +85,7 @@ The build checks four base archives and their manifests, then pins the MineLite 
 
 ## 中文说明
 
-**MineLite Platform · 0.6.5**
+**MineLite Platform · 0.6.6**
 
 Windows x64。请完整解压，打开最外层 MineLite.exe。四个引擎运行目录必须与主程序一同保留。打开窗口只会识别显卡，测速和挖矿均须明确确认。
 
@@ -82,11 +97,26 @@ Windows x64。请完整解压，打开最外层 MineLite.exe。四个引擎运�
 
 点击 **更新** 可检查 GitHub 正式版。可关闭每日检查，运行中不弹升级通知。经你确认后，程序会核对发行包 SHA-256，解压到相邻新目录。Windows 程序未签名，运行前请核对文件。
 
+## 显卡兼容范围
+
+| 显卡系列 | 驱动与设备满足条件时可选 |
+|---|---|
+| Intel Arc 桌面 A380、A580、A750、A770、B570、B580 | TRAI、POWM、RQT 测试网、PRL |
+| GeForce GTX 16 与 RTX 20、30、40、50 系列，含可识别的笔记本型号 | TRAI、POWM、RQT 测试网、PRL |
+| GeForce GTX 1050 至 1080 Ti | 仅内置 TRAI |
+
+表格说明软件开放的入口。真机短测覆盖桌面 A770 16 GB 和 RTX 4080 16 GB。其余型号含 4080 SUPER、笔记本版与 Xe2 尚待真机验证，请先离线测速。可用显存、计算能力、PCI 标识、温度传感器和驱动会影响运行。本版未开放 Intel 核显、Arc 移动版、Arc Pro、A310 和 AMD。
+
+- 使用 Windows x64、.NET Framework 4.8 和含 OpenCL 的显卡厂商完整驱动。NVIDIA 的 CUDA 路线需要 580 或更新的驱动，检测到旧版时仅显示 TRAI。若完整解压后仍提示缺少运行库，可查看[微软 x64 Visual C++ 运行库](https://learn.microsoft.com/zh-cn/cpp/windows/latest-supported-vc-redist?view=msvc-170)。
+- NVIDIA 默认功耗按驱动范围及当前上限设置。固定功耗由驱动管理。新型号若只能读取部分传感器，确认时会提示核心温度达到 75°C 即停止。无法读取核心温度时禁止启动。散热或监控异常时请停用。
+- NVIDIA 挖 PRL 会核对 PCI 与 UUID。多张 NVIDIA 卡时，TRAI 使用内置引擎。同型号 Intel 卡若不能唯一映射，PRL 和 RQT 会禁用并提示原因。使用前请停下对应显卡上的其他任务。
+- NVIDIA 挖 PRL 需另装[原版 SRBMiner 4.0.0](https://github.com/doktor83/SRBMiner-Multi/releases/tag/4.0.0)。程序在填写收款信息前检查，离线测速不需要。RQT 仅在矿池明确未返回首个任务时，等进程退出并恢复功耗后重试一次。
+
 ## 使用
 
 1. 先停用同卡外部任务和自动守护程序。正在运行的日常 PRL 任务只读观察，平台不会替你停止其他程序。若旧任务自动恢复，请先处理相应计划任务。不要让两套控制软件同时调节同一张卡。
-2. 勾选显卡，点击标题中的币名切换 TRAI、POWM、RQT 或 PRL。仅支持当前已核对的 A770、RTX 4080 路线。按 PCI 选择设备，映射不唯一、原包校验失败或存在占用时拒绝启动。勾选后可调功耗，双击标签恢复本次默认值。
-3. **离线测速** 使用真实显卡计算。每张卡通常约 50 秒，PRL 约 47 秒。NVIDIA 跑 POWM 含预热最多约 120 秒。多卡按顺序执行。无需钱包，不连接矿池、不产币、不收开发者费。PRL 使用原版离线固定测试任务，报告来自实际执行和计时。NVIDIA 测速用 CPPminer CUDA，联网仅用 SRBMiner，二者不可直接视作同一引擎。
+2. 勾选显卡，点击标题中的币名切换 TRAI、POWM、RQT 或 PRL。按 PCI 选择设备，映射不唯一、原包校验失败或存在占用时拒绝启动。勾选后可调功耗，双击标签恢复本次默认值。
+3. **离线测速** 使用真实显卡计算。每张卡通常约 50 秒，PRL 约 47 秒。NVIDIA 跑 POWM 测速含预热最多约 120 秒。联网启动可能更久。「已连接」旁的秒数表示已连上矿池，仍在等待首次算力。多卡按顺序执行。无需钱包，不连接矿池、不产币、不收开发者费。PRL 使用原版离线固定测试任务，报告来自实际执行和计时。NVIDIA 测速用 CPPminer CUDA，联网仅用 SRBMiner，二者不可直接视作同一引擎。
 4. **开始挖矿** 会真实连接矿池、消耗电力并按原版规则计费。确认币种、网络、显卡、功耗、收款信息和费率后再启动。仅填写本人控制的公开收款信息。**RQT 仅接测试网**，填写收款页上 64 个十六进制字符的公开 Key Hash，不能填私钥。
 5. 切币不会结束已有任务。可选另一张空闲卡启动不同币种。**停止任务** 只停止当前币种在本窗口创建的任务。也可以在 **说明** 中单独停止某张卡。退出时等待所属进程结束与功耗恢复。遇到恢复警告请先检查驱动设置，不要手动删除恢复记录后强行重启。
 

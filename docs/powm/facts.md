@@ -1,4 +1,4 @@
-# MineLite 0.6.5 · PowMachina (POWM)
+# MineLite 0.6.6 · PowMachina (POWM)
 
 Run MachinaHash-G on your GPU and read the projected daily POWM output.
 
@@ -6,6 +6,6 @@ Extract all files, keep the engines folder and open the top-level MineLite.exe. 
 
 MineLite charges 1% on mining. Pool fees are separate.
 
-[Walkthrough](https://gezc1992.github.io/MineLite/powm/#setup) · [Offline results](https://gezc1992.github.io/MineLite/powm/#tests) · [Windows x64 ZIP](https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.5/MineLite-v0.6.5-windows-x64.zip)
+[Walkthrough](https://gezc1992.github.io/MineLite/powm/#setup) · [Offline results](https://gezc1992.github.io/MineLite/powm/#tests) · [Windows x64 ZIP](https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.6/MineLite-v0.6.6-windows-x64.zip)
 
-SHA-256: 307567fb736d2b2bf612424ac8375329531253d8e6a77302aab8be06cb927d15
+SHA-256: 46fc83bc41799338e7aa3f3f6b0924e393176f3a590356e6d762f181ed284459
