@@ -8,11 +8,11 @@
       "name": "Tenrai",
       "algorithm": "TenQ",
       "platform": "Windows x64",
-      "version": "0.6.6",
+      "version": "0.6.7",
       "repository": "https://github.com/GeZC1992/MineLite",
-      "release": "https://github.com/GeZC1992/MineLite/releases/tag/minelite-v0.6.6",
-      "zip": "https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.6/MineLite-v0.6.6-windows-x64.zip",
-      "sha256": "46fc83bc41799338e7aa3f3f6b0924e393176f3a590356e6d762f181ed284459",
+      "release": "https://github.com/GeZC1992/MineLite/releases/tag/minelite-v0.6.7",
+      "zip": "https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.7/MineLite-v0.6.7-windows-x64.zip",
+      "sha256": "771c99f6ab5e1c5fa2cf6f276004d0102ae73893768a55030cfed66d49f44e41",
       "guide_en": "https://gezc1992.github.io/MineLite/trai/",
       "guide_zh": "https://gezc1992.github.io/MineLite/zh/trai/",
       "fee_percent_of_completed_batches": 1,
@@ -65,10 +65,10 @@
       ],
       "xe2_status": "offline compilation for BMG-G21, no B-series hardware test",
       "screenshots": {
-        "zh": "https://gezc1992.github.io/MineLite/images/gui/guide-066/trai-zh-select.png",
-        "en": "https://gezc1992.github.io/MineLite/images/gui/guide-066/trai-en-select.png",
-        "intel": "https://gezc1992.github.io/MineLite/images/gui/guide-066/trai-en-result.png",
-        "nvidia": "https://gezc1992.github.io/MineLite/images/gui/guide-066/trai-en-nvidia.png"
+        "zh": "https://gezc1992.github.io/MineLite/images/gui/guide-067/trai-zh-select.png",
+        "en": "https://gezc1992.github.io/MineLite/images/gui/guide-067/trai-en-select.png",
+        "intel": "https://gezc1992.github.io/MineLite/images/gui/guide-067/trai-en-result.png",
+        "nvidia": "https://gezc1992.github.io/MineLite/images/gui/guide-067/trai-en-nvidia.png"
       },
       "walkthrough_zh": "https://gezc1992.github.io/MineLite/zh/trai/#setup",
       "walkthrough_en": "https://gezc1992.github.io/MineLite/trai/#setup",
@@ -132,11 +132,11 @@
       "name": "PowMachina",
       "algorithm": "MachinaHash-G",
       "platform": "Windows x64",
-      "version": "0.6.6",
+      "version": "0.6.7",
       "repository": "https://github.com/GeZC1992/MineLite",
-      "release": "https://github.com/GeZC1992/MineLite/releases/tag/minelite-v0.6.6",
-      "zip": "https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.6/MineLite-v0.6.6-windows-x64.zip",
-      "sha256": "46fc83bc41799338e7aa3f3f6b0924e393176f3a590356e6d762f181ed284459",
+      "release": "https://github.com/GeZC1992/MineLite/releases/tag/minelite-v0.6.7",
+      "zip": "https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.7/MineLite-v0.6.7-windows-x64.zip",
+      "sha256": "771c99f6ab5e1c5fa2cf6f276004d0102ae73893768a55030cfed66d49f44e41",
       "guide_en": "https://gezc1992.github.io/MineLite/powm/",
       "guide_zh": "https://gezc1992.github.io/MineLite/zh/powm/",
       "fee_percent_of_completed_batches": 1,
@@ -195,10 +195,10 @@
         "network_switching": false
       },
       "screenshots": {
-        "zh": "https://gezc1992.github.io/MineLite/images/gui/guide-066/powm-zh-select.png",
-        "en": "https://gezc1992.github.io/MineLite/images/gui/guide-066/powm-en-select.png",
-        "intel": "https://gezc1992.github.io/MineLite/images/gui/guide-066/powm-en-result.png",
-        "nvidia": "https://gezc1992.github.io/MineLite/images/gui/guide-066/powm-en-nvidia.png"
+        "zh": "https://gezc1992.github.io/MineLite/images/gui/guide-067/powm-zh-select.png",
+        "en": "https://gezc1992.github.io/MineLite/images/gui/guide-067/powm-en-select.png",
+        "intel": "https://gezc1992.github.io/MineLite/images/gui/guide-067/powm-en-result.png",
+        "nvidia": "https://gezc1992.github.io/MineLite/images/gui/guide-067/powm-en-nvidia.png"
       },
       "walkthrough_zh": "https://gezc1992.github.io/MineLite/zh/powm/#setup",
       "walkthrough_en": "https://gezc1992.github.io/MineLite/powm/#setup",
@@ -290,11 +290,11 @@
       },
       "product": "MineLite",
       "executable": "MineLite.exe",
-      "version": "0.6.6",
+      "version": "0.6.7",
       "repository": "https://github.com/GeZC1992/MineLite",
-      "release": "https://github.com/GeZC1992/MineLite/releases/tag/minelite-v0.6.6",
-      "zip": "https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.6/MineLite-v0.6.6-windows-x64.zip",
-      "sha256": "46fc83bc41799338e7aa3f3f6b0924e393176f3a590356e6d762f181ed284459",
+      "release": "https://github.com/GeZC1992/MineLite/releases/tag/minelite-v0.6.7",
+      "zip": "https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.7/MineLite-v0.6.7-windows-x64.zip",
+      "sha256": "771c99f6ab5e1c5fa2cf6f276004d0102ae73893768a55030cfed66d49f44e41",
       "intel_experimental": [
         "A770 8 GB",
         "A750",
@@ -317,10 +317,10 @@
         "network_switching": false
       },
       "screenshots": {
-        "zh": "https://gezc1992.github.io/MineLite/images/gui/guide-066/rqt-zh-select.png",
-        "en": "https://gezc1992.github.io/MineLite/images/gui/guide-066/rqt-en-select.png",
-        "intel": "https://gezc1992.github.io/MineLite/images/gui/guide-066/rqt-en-result.png",
-        "nvidia": "https://gezc1992.github.io/MineLite/images/gui/guide-066/rqt-en-nvidia.png"
+        "zh": "https://gezc1992.github.io/MineLite/images/gui/guide-067/rqt-zh-select.png",
+        "en": "https://gezc1992.github.io/MineLite/images/gui/guide-067/rqt-en-select.png",
+        "intel": "https://gezc1992.github.io/MineLite/images/gui/guide-067/rqt-en-result.png",
+        "nvidia": "https://gezc1992.github.io/MineLite/images/gui/guide-067/rqt-en-nvidia.png"
       },
       "walkthrough_zh": "https://gezc1992.github.io/MineLite/zh/rqt/#setup",
       "walkthrough_en": "https://gezc1992.github.io/MineLite/rqt/#setup",
@@ -380,13 +380,13 @@
       }
     },
     {
-      "version": "0.6.6",
+      "version": "0.6.7",
       "website": "https://gezc1992.github.io/MineLite/",
       "repository": "https://github.com/GeZC1992/MineLite",
-      "release": "https://github.com/GeZC1992/MineLite/releases/tag/minelite-v0.6.6",
-      "zip": "https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.6/MineLite-v0.6.6-windows-x64.zip",
-      "sha256": "46fc83bc41799338e7aa3f3f6b0924e393176f3a590356e6d762f181ed284459",
-      "bytes": 78148461,
+      "release": "https://github.com/GeZC1992/MineLite/releases/tag/minelite-v0.6.7",
+      "zip": "https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.7/MineLite-v0.6.7-windows-x64.zip",
+      "sha256": "771c99f6ab5e1c5fa2cf6f276004d0102ae73893768a55030cfed66d49f44e41",
+      "bytes": 78156048,
       "product": "MineLite",
       "executable": "MineLite.exe",
       "platform": "Windows x64",
@@ -403,10 +403,10 @@
       "walkthrough_zh": "https://gezc1992.github.io/MineLite/zh/prl/#setup",
       "walkthrough_en": "https://gezc1992.github.io/MineLite/prl/#setup",
       "screenshots": {
-        "zh": "https://gezc1992.github.io/MineLite/images/gui/guide-066/prl-zh-select.png",
-        "en": "https://gezc1992.github.io/MineLite/images/gui/guide-066/prl-en-select.png",
-        "intel": "https://gezc1992.github.io/MineLite/images/gui/guide-066/prl-en-result.png",
-        "nvidia": "https://gezc1992.github.io/MineLite/images/gui/guide-066/prl-en-nvidia.png"
+        "zh": "https://gezc1992.github.io/MineLite/images/gui/guide-067/prl-zh-select.png",
+        "en": "https://gezc1992.github.io/MineLite/images/gui/guide-067/prl-en-select.png",
+        "intel": "https://gezc1992.github.io/MineLite/images/gui/guide-067/prl-en-result.png",
+        "nvidia": "https://gezc1992.github.io/MineLite/images/gui/guide-067/prl-en-nvidia.png"
       },
       "offline_record": {
         "date": "2026-12-27",
@@ -495,12 +495,12 @@
   ],
   "slogan": "Mining Made Simple",
   "platform": {
-    "version": "0.6.6",
+    "version": "0.6.7",
     "website": "https://gezc1992.github.io/MineLite/",
     "repository": "https://github.com/GeZC1992/MineLite",
-    "release": "https://github.com/GeZC1992/MineLite/releases/tag/minelite-v0.6.6",
-    "zip": "https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.6/MineLite-v0.6.6-windows-x64.zip",
-    "sha256": "46fc83bc41799338e7aa3f3f6b0924e393176f3a590356e6d762f181ed284459",
-    "bytes": 78148461
+    "release": "https://github.com/GeZC1992/MineLite/releases/tag/minelite-v0.6.7",
+    "zip": "https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.7/MineLite-v0.6.7-windows-x64.zip",
+    "sha256": "771c99f6ab5e1c5fa2cf6f276004d0102ae73893768a55030cfed66d49f44e41",
+    "bytes": 78156048
   }
 }

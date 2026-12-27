@@ -1,8 +1,8 @@
-# MineLite 0.6.6
+# MineLite 0.6.7
 
 One Windows x64 GPU miner for TRAI, POWM, PRL and the RQT testnet. No automatic mining.
-- [Download](https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.6/MineLite-v0.6.6-windows-x64.zip)
-- SHA-256: 46fc83bc41799338e7aa3f3f6b0924e393176f3a590356e6d762f181ed284459
+- [Download](https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.7/MineLite-v0.6.7-windows-x64.zip)
+- SHA-256: 771c99f6ab5e1c5fa2cf6f276004d0102ae73893768a55030cfed66d49f44e41
 - [Setup and fees](https://github.com/GeZC1992/MineLite#readme)
 - [Website](https://gezc1992.github.io/MineLite/)
 - [PRL setup](https://gezc1992.github.io/MineLite/prl/#setup) · [PRL 中文教程](https://gezc1992.github.io/MineLite/zh/prl/#setup)

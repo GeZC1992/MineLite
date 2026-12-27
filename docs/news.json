@@ -212,15 +212,15 @@
     "sources": [
       [
         "MineLite-TRAI minelite-v0.1.0.12",
-        "https://github.com/GeZC1992/MineLite/releases/tag/minelite-v0.6.6"
+        "https://github.com/GeZC1992/MineLite/releases/tag/minelite-v0.6.7"
       ],
       [
         "MineLite-POWM minelite-v0.1.4",
-        "https://github.com/GeZC1992/MineLite/releases/tag/minelite-v0.6.6"
+        "https://github.com/GeZC1992/MineLite/releases/tag/minelite-v0.6.7"
       ],
       [
         "MineLite-RQT minelite-v0.1.3",
-        "https://github.com/GeZC1992/MineLite/releases/tag/minelite-v0.6.6"
+        "https://github.com/GeZC1992/MineLite/releases/tag/minelite-v0.6.7"
       ]
     ],
     "to": "benchmarks/#gui",
