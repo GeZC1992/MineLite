@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-28T08:30:56+08:00",
+  "asOf": "2026-12-28T20:30:35+08:00",
   "cnyPerUsd": 6.70595,
   "gross": true,
   "electricityDeducted": false,
@@ -9,8 +9,8 @@
         "ticker": "PRL",
         "name": "Pearl",
         "hashrate": 124000000000000.0,
-        "coins24h": 1.068481476764706,
-        "usd24h": 1.4446568211764705,
+        "coins24h": 1.0694734370117647,
+        "usd24h": 1.4069781082352941,
         "measured": true,
         "source": "cppminer",
         "testWatts": 205
@@ -19,48 +19,48 @@
         "ticker": "TRAI",
         "name": "Tenrai",
         "hashrate": 2347000,
-        "coins24h": 46.40188653670188,
-        "usd24h": 0.6016102033445125,
+        "coins24h": 58.26543263271101,
+        "usd24h": 0.5185349656777906,
         "measured": true
       },
       {
         "ticker": "QTC",
         "name": "Quantus",
         "hashrate": 138303045,
-        "coins24h": 0.0102914191,
-        "usd24h": 0.17265914,
+        "coins24h": 0.0106732677,
+        "usd24h": 0.17873454,
         "measured": false
       },
       {
         "ticker": "ERG",
         "name": "Ergo",
         "hashrate": 126500000,
-        "coins24h": 0.6700612415,
-        "usd24h": 0.10198071,
+        "coins24h": 0.6315675703,
+        "usd24h": 0.09781064,
         "measured": false
       },
       {
         "ticker": "RVN",
         "name": "Ravencoin",
         "hashrate": 25500000,
-        "coins24h": 120.3741797635,
-        "usd24h": 0.06432187,
+        "coins24h": 121.9078095,
+        "usd24h": 0.06103179,
         "measured": false
       },
       {
         "ticker": "NEXA",
         "name": "Nexa",
         "hashrate": 30000000,
-        "coins24h": 86272.9362720724,
-        "usd24h": 0.0315155,
+        "coins24h": 86756.2982447642,
+        "usd24h": 0.03183956,
         "measured": false
       },
       {
         "ticker": "ETHW",
         "name": "EthereumPoW",
         "hashrate": 17000000,
-        "coins24h": 0.1280172028,
-        "usd24h": 0.01653249,
+        "coins24h": 0.130226799,
+        "usd24h": 0.01644258,
         "measured": false
       }
     ],
@@ -69,8 +69,8 @@
         "ticker": "PRL",
         "name": "Pearl",
         "hashrate": 104000000000000.0,
-        "coins24h": 0.8961457547058824,
-        "usd24h": 1.2116476564705883,
+        "coins24h": 0.8969777213647059,
+        "usd24h": 1.1800461552941177,
         "measured": true,
         "source": "cppminer",
         "testWatts": 200
@@ -79,32 +79,32 @@
         "ticker": "QTC",
         "name": "Quantus",
         "hashrate": 110314472,
-        "coins24h": 0.0082087308,
-        "usd24h": 0.13771788,
+        "coins24h": 0.0085133042,
+        "usd24h": 0.14256379,
         "measured": false
       },
       {
         "ticker": "ERG",
         "name": "Ergo",
         "hashrate": 40300000,
-        "coins24h": 0.2134661505,
-        "usd24h": 0.03248872,
+        "coins24h": 0.2012029493,
+        "usd24h": 0.03116023,
         "measured": false
       },
       {
         "ticker": "RVN",
         "name": "Ravencoin",
         "hashrate": 9612675,
-        "coins24h": 45.3771713121,
-        "usd24h": 0.02424726,
+        "coins24h": 45.9553001053,
+        "usd24h": 0.02300701,
         "measured": false
       },
       {
         "ticker": "NEXA",
         "name": "Nexa",
         "hashrate": 9300000,
-        "coins24h": 26744.6102443424,
-        "usd24h": 0.00976981,
+        "coins24h": 26894.4524558769,
+        "usd24h": 0.00987026,
         "measured": false
       }
     ],
@@ -113,8 +113,8 @@
         "ticker": "PRL",
         "name": "Pearl",
         "hashrate": 90600000000000.0,
-        "coins24h": 0.7806808209264706,
-        "usd24h": 1.055531516117647,
+        "coins24h": 0.7814055918811764,
+        "usd24h": 1.0280017468235294,
         "measured": false,
         "source": "intelB",
         "estimate": {
@@ -127,32 +127,32 @@
         "ticker": "QTC",
         "name": "Quantus",
         "hashrate": 95635907,
-        "coins24h": 0.007116468,
-        "usd24h": 0.11939298,
+        "coins24h": 0.0073805145,
+        "usd24h": 0.1235941,
         "measured": false
       },
       {
         "ticker": "RVN",
         "name": "Ravencoin",
         "hashrate": 17500000,
-        "coins24h": 82.6097312103,
-        "usd24h": 0.04414246,
+        "coins24h": 83.6622222059,
+        "usd24h": 0.04188456,
         "measured": false
       },
       {
         "ticker": "ERG",
         "name": "Ergo",
         "hashrate": 29000000,
-        "coins24h": 0.1536108775,
-        "usd24h": 0.02337898,
+        "coins24h": 0.1447862414,
+        "usd24h": 0.02242299,
         "measured": false
       },
       {
         "ticker": "NEXA",
         "name": "Nexa",
         "hashrate": 5500000,
-        "coins24h": 15816.7049832133,
-        "usd24h": 0.00577784,
+        "coins24h": 15905.3213448734,
+        "usd24h": 0.00583725,
         "measured": false
       }
     ],
@@ -161,8 +161,8 @@
         "ticker": "PRL",
         "name": "Pearl",
         "hashrate": 108400000000000.0,
-        "coins24h": 0.9340596135588237,
-        "usd24h": 1.2629096727058826,
+        "coins24h": 0.9349267788070589,
+        "usd24h": 1.2299711849411765,
         "measured": false,
         "source": "intelA",
         "estimate": {
@@ -175,40 +175,40 @@
         "ticker": "QTC",
         "name": "Quantus",
         "hashrate": 121255489,
-        "coins24h": 0.0090228748,
-        "usd24h": 0.15137677,
+        "coins24h": 0.0093576558,
+        "usd24h": 0.1567033,
         "measured": false
       },
       {
         "ticker": "XTM",
         "name": "Tari C29",
         "hashrate": 3.1,
-        "coins24h": 312.6318938755,
-        "usd24h": 0.10316852,
+        "coins24h": 316.0864489084,
+        "usd24h": 0.11695199,
         "measured": false
       },
       {
         "ticker": "ERG",
         "name": "Ergo",
         "hashrate": 126500000,
-        "coins24h": 0.6700612415,
-        "usd24h": 0.10198071,
+        "coins24h": 0.6315675703,
+        "usd24h": 0.09781064,
         "measured": false
       },
       {
         "ticker": "RVN",
         "name": "Ravencoin",
         "hashrate": 15500000,
-        "coins24h": 73.168619072,
-        "usd24h": 0.03909761,
+        "coins24h": 74.1008253823,
+        "usd24h": 0.03709776,
         "measured": false
       },
       {
         "ticker": "NEXA",
         "name": "Nexa",
         "hashrate": 30000000,
-        "coins24h": 86272.9362720724,
-        "usd24h": 0.0315155,
+        "coins24h": 86756.2982447642,
+        "usd24h": 0.03183956,
         "measured": false
       }
     ],
@@ -217,8 +217,8 @@
         "ticker": "PRL",
         "name": "Pearl",
         "hashrate": 93200000000000.0,
-        "coins24h": 0.8030844647941178,
-        "usd24h": 1.0858227075294118,
+        "coins24h": 0.8038300349152941,
+        "usd24h": 1.0575029007058825,
         "measured": false,
         "source": "intelA",
         "estimate": {
@@ -231,8 +231,8 @@
         "ticker": "ERG",
         "name": "Ergo",
         "hashrate": 119000000.0,
-        "coins24h": 0.6303342904229249,
-        "usd24h": 0.09593442284584981,
+        "coins24h": 0.5941228526932806,
+        "usd24h": 0.09201159019762846,
         "measured": true,
         "source": "ergA580",
         "testWatts": 145
@@ -243,8 +243,8 @@
         "ticker": "PRL",
         "name": "Pearl",
         "hashrate": 18800000000000.0,
-        "coins24h": 0.16199557873529413,
-        "usd24h": 0.21902861482352945,
+        "coins24h": 0.1621459727082353,
+        "usd24h": 0.2133160357647059,
         "measured": true,
         "source": "cppminerFork",
         "testWatts": null
@@ -253,25 +253,25 @@
         "ticker": "QTC",
         "name": "Quantus",
         "hashrate": 42487427,
-        "coins24h": 0.0031615784,
-        "usd24h": 0.0530418,
+        "coins24h": 0.0032788843,
+        "usd24h": 0.0549082,
         "measured": false
       },
       {
         "ticker": "ERG",
         "name": "Ergo",
         "hashrate": 45400000,
-        "coins24h": 0.2404804772,
-        "usd24h": 0.03660019,
+        "coins24h": 0.2266653573,
+        "usd24h": 0.03510358,
         "measured": false
       }
     ]
   },
-  "powmA770Coins24h": 16.475886,
+  "powmA770Coins24h": 18.274977,
   "prlKryptexBase": {
     "hashrate": 34000000000000,
-    "coins24h": 0.2929707275,
-    "usd24h": 0.39611558
+    "coins24h": 0.2932427166,
+    "usd24h": 0.38578432
   },
   "sources": {
     "ka770": "https://pool.kryptex.com/device/gpu/intel/arc-a770",
