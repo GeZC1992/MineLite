@@ -1,18 +1,20 @@
-# MineLite Platform · 0.6.7
+# MineLite Platform · 0.6.8
 
-Windows x64 · [Website](https://gezc1992.github.io/MineLite/) · [Download](https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.7/MineLite-v0.6.7-windows-x64.zip) · [简体中文](#中文说明)
+Windows x64 · [Website](https://minelite.cc/) · [Download](https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.8/MineLite-v0.6.8-windows-x64.zip) · [简体中文](#中文说明)
 
 Extract the entire ZIP and run **MineLite.exe** from the top-level folder. Keep the four miner folders under **engines**. Opening the app only detects your GPUs. Benchmarking and mining both require confirmation.
 
 **Language** defaults to English on first launch. Select **中文** in the upper-right corner to switch to Simplified Chinese, or **EN** to switch back. MineLite saves your choice immediately in %LOCALAPPDATA%\MineLite\platform-language.txt for your Windows account and restores it on the next launch. The standalone miners keep their own preferences.
 
-### Updating from 0.6.6 or earlier
+### Updating from 0.6.7 or earlier
 
-If **Update** reports a connection failure, download [the current release](https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.7/MineLite-v0.6.7-windows-x64.zip) manually. Stop your mining tasks, extract to a new folder and keep the previous installation until you have verified the new one. The app checks for updates even when GPU detection finds no usable cards. If the destination exists, you can confirm a separate folder without overwriting it.
+If **Update** reports a connection failure, download [the current release](https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.8/MineLite-v0.6.8-windows-x64.zip) manually. Stop your mining tasks, extract to a short new path such as D:\MineLite and keep the previous installation until you have verified the new one. The app checks for updates even when GPU detection finds no usable cards. If the destination exists, you can confirm a separate folder without overwriting it.
 
 ### Upgrading from MineLite-POWM
 
 The old POWM update channel now delivers the unified app. The compatibility ZIP retains **MineLite-POWM.exe** and **runtime** for the existing updater and opens on POWM. Future updates use [GeZC1992/MineLite](https://github.com/GeZC1992/MineLite/releases). No mining begins on launch. Previous installations stay in place.
+
+**Optional updates** can be skipped. **Required updates** apply only when the installed version is below the [published minimum](https://minelite.cc/updates.json). Before a new live or testnet job, MineLite checks the minimum on GitHub even if daily reminders are off. A failed check keeps the last verified minimum. Without a previous minimum, a network error alone does not block a start. Existing jobs, Stop and offline benchmarking remain available. Nothing installs automatically.
 
 **Update** checks GitHub for a newer stable version. The optional daily check prompts only when idle. Installation requires confirmation, verifies the release SHA-256 and extracts to a new sibling folder. These Windows binaries are unsigned. Verify the ZIP before running it.
 
@@ -78,7 +80,7 @@ Missing values appear as **—** during warm-up, without GPU selection or rate d
 
 Daily estimates use observed engine rates to project 24 hours of gross revenue before electricity and fees. Existing local PRL guards provide read-only, time-checked rates. Those jobs remain outside the platform's control. Neither benchmarks nor live estimates confirm pool credit or wallet payouts. Click the coin information icon for details. Benchmark results and earnings history are not saved on exit.
 
-Quotes convert measured work to estimates. GPU model averages never fill missing rates. MineLite prefers a valid local or bundled snapshot and can fetch the [daily feed](https://gezc1992.github.io/MineLite/news/earnings.json) when you open the coin selector. Valid online prices are cached locally. With a measured rate, live mainnet sessions refresh quotes on demand. If the 26-hour window expires, use **Refresh online** after the benchmark. The app does not initiate a refresh during a benchmark or send GPU or wallet details to the feed.
+Quotes convert measured work to estimates. GPU model averages never fill missing rates. MineLite prefers a valid local or bundled snapshot and can fetch the [daily feed](https://minelite.cc/news/earnings.json) when you open the coin selector. If the site is unreachable or its snapshot has expired, MineLite tries the same file on GitHub. Valid online prices are cached locally. With a measured rate, live mainnet sessions refresh quotes on demand. If the 26-hour window expires, use **Refresh online** after the benchmark. The app does not initiate a refresh during a benchmark or send GPU or wallet details to the feed.
 
 ## Compatibility notes
 
@@ -93,19 +95,21 @@ The build checks four base archives and their manifests, then pins the MineLite 
 
 ## 中文说明
 
-**MineLite Platform · 0.6.7**
+**MineLite Platform · 0.6.8**
 
 Windows x64。请完整解压，打开最外层 MineLite.exe。四个引擎运行目录必须与主程序一同保留。打开窗口只会识别显卡，测速和挖矿均须明确确认。
 
 首次启动默认显示英文。点击右上角 **中文** 切换到简体中文，点击 **EN** 切回英文。程序会立即保存选择，下次打开时沿用。语言设置保存在当前 Windows 用户的 %LOCALAPPDATA%\MineLite\platform-language.txt，独立矿工的语言不受影响。
 
-### 从 0.6.6 或更早版本升级
+### 从 0.6.7 或更早版本升级
 
-旧版如果提示检查更新失败，请到[正式发布页](https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.7/MineLite-v0.6.7-windows-x64.zip)手动下载。先停下自己的挖矿任务，完整解压到新文件夹，验证成功前请保留原目录。新版即使没有可用显卡也可检查更新。目标目录已存在时可以确认新目录，不覆盖已有文件。
+旧版如果提示检查更新失败，请到[正式发布页](https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.8/MineLite-v0.6.8-windows-x64.zip)手动下载。先停下自己的挖矿任务，完整解压到较短的新路径（例如 D:\MineLite），验证成功前请保留原目录。新版即使没有可用显卡也可检查更新。目标目录已存在时可以确认新目录，不覆盖已有文件。
 
 ### 从 MineLite-POWM 升级
 
 旧 POWM 更新通道现提供统一版。兼容包为旧更新器保留 **MineLite-POWM.exe** 和 **runtime** 目录，默认选中 POWM，后续更新来自 [GeZC1992/MineLite](https://github.com/GeZC1992/MineLite/releases)。打开程序不会开始挖矿，原目录会保留。
+
+**普通更新**可以跳过。低于[最低支持版本](https://minelite.cc/updates.json)时，需先升级才能新开主网或测试网任务。关闭每日提醒后，开挖前仍会从 GitHub 检查最低版本。检查失败时沿用上次有效的要求，没有历史记录时允许继续。运行中的任务、停止按钮和离线测速不受影响，软件不会自动安装。
 
 点击 **更新** 可检查 GitHub 正式版。可关闭每日检查，运行中不弹升级通知。经你确认后，程序会核对发行包 SHA-256，解压到相邻新目录。Windows 程序未签名，运行前请核对文件。
 
@@ -169,7 +173,7 @@ Windows x64。请完整解压，打开最外层 MineLite.exe。四个引擎运�
 
 - 未选卡、没有算力、正在预热、报价缺失或过期，以及双卡数据不全时，缺失的数值显示「—」。POWM 若只有产量数据，只显示币量。RQT 不显示现金估值。
 - 当前币种按真实引擎输出计算 24 小时毛收益，未扣电费或手续费。原有双卡 PRL 守护程序的状态只读接入，读取最近的本机速率并检查新鲜度，不会转换成平台任务。测速与联网的估值均不代表矿池已入账或钱包已到账。详情页可查看来源。关闭程序不会保存本次测速和收益历史。
-- 行情仅用来换算，不用机型参考算力补缺。优先采用当前有效的本机或内置报价，选币时按需读取 [MineLite 日收益快照](https://gezc1992.github.io/MineLite/news/earnings.json)，有效行情会缓存到本机。主网挖矿获得算力后按需刷新。超过 26 小时不再计价，测速期间不主动联网，结束后可点「联网刷新」。程序不会把显卡或钱包信息发到行情站。
+- 行情仅用来换算，不用机型参考算力补缺。优先采用当前有效的本机或内置报价，选币时按需读取 [MineLite 日收益快照](https://minelite.cc/news/earnings.json)，官网无法访问或报价过期时会尝试 GitHub 上的同一文件。有效行情会缓存到本机。主网挖矿获得算力后按需刷新。超过 26 小时不再计价，测速期间不主动联网，结束后可点「联网刷新」。程序不会把显卡或钱包信息发到行情站。
 
 ## 兼容说明
 
