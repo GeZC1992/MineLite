@@ -1,5 +1,5 @@
 (() => {
-  if (location.hostname !== 'gezc1992.github.io') return;
+  if (location.hostname !== 'minelite.cc') return;
   const key = 'arcTrail.noStats';
   const owner = location.hash === '#arc-owner';
   try {
@@ -15,7 +15,7 @@
     }
   } catch { if (owner) return; }
   if (navigator.webdriver || navigator.globalPrivacyControl || navigator.doNotTrack === '1') return;
-  const page = location.pathname.replace(/^\/MineLite\//,'').replace(/index\.html$/,'');
+  const page = location.pathname.replace(/^\//,'').replace(/index\.html$/,'');
   if (!/^(zh\/)?((benchmarks|powm|trai|rqt|prl|arc-a-series|arc-b-series|news(?:\/[a-z0-9-]+)?)\/)?$/.test(page)) return;
   let source = 'direct';
   try {

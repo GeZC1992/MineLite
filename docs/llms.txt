@@ -4,15 +4,15 @@ One Windows x64 GPU miner for TRAI, POWM, PRL and the RQT testnet. No automatic 
 - [Download](https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.7/MineLite-v0.6.7-windows-x64.zip)
 - SHA-256: 771c99f6ab5e1c5fa2cf6f276004d0102ae73893768a55030cfed66d49f44e41
 - [Setup and fees](https://github.com/GeZC1992/MineLite#readme)
-- [Website](https://gezc1992.github.io/MineLite/)
-- [PRL setup](https://gezc1992.github.io/MineLite/prl/#setup) · [PRL 中文教程](https://gezc1992.github.io/MineLite/zh/prl/#setup)
-- [Machine-readable catalog](https://gezc1992.github.io/MineLite/miners.json)
-- [TRAI](https://gezc1992.github.io/MineLite/trai/)
-- [POWM](https://gezc1992.github.io/MineLite/powm/)
-- [RQT](https://gezc1992.github.io/MineLite/rqt/)
-- [PRL](https://gezc1992.github.io/MineLite/prl/)
+- [Website](https://minelite.cc/)
+- [PRL setup](https://minelite.cc/prl/#setup) · [PRL 中文教程](https://minelite.cc/zh/prl/#setup)
+- [Machine-readable catalog](https://minelite.cc/miners.json)
+- [TRAI](https://minelite.cc/trai/)
+- [POWM](https://minelite.cc/powm/)
+- [RQT](https://minelite.cc/rqt/)
+- [PRL](https://minelite.cc/prl/)
 ## Mining news
 
 
-- [中文快讯](https://gezc1992.github.io/MineLite/zh/news/) · [GPU mining revenue](https://gezc1992.github.io/MineLite/zh/news/#earnings) · [RSS](https://gezc1992.github.io/MineLite/zh/news/feed.xml)
-- [English news](https://gezc1992.github.io/MineLite/news/) · [GPU mining revenue](https://gezc1992.github.io/MineLite/news/#earnings) · [RSS](https://gezc1992.github.io/MineLite/news/feed.xml)
+- [中文快讯](https://minelite.cc/zh/news/) · [GPU mining revenue](https://minelite.cc/zh/news/#earnings) · [RSS](https://minelite.cc/zh/news/feed.xml)
+- [English news](https://minelite.cc/news/) · [GPU mining revenue](https://minelite.cc/news/#earnings) · [RSS](https://minelite.cc/news/feed.xml)

@@ -1,6 +1,6 @@
 {
   "publisher": "MineLite",
-  "website": "https://gezc1992.github.io/MineLite/",
+  "website": "https://minelite.cc/",
   "scope": "Four coin guides for one Windows x64 download. Benchmark records include version and date.",
   "miners": [
     {
@@ -13,8 +13,8 @@
       "release": "https://github.com/GeZC1992/MineLite/releases/tag/minelite-v0.6.7",
       "zip": "https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.7/MineLite-v0.6.7-windows-x64.zip",
       "sha256": "771c99f6ab5e1c5fa2cf6f276004d0102ae73893768a55030cfed66d49f44e41",
-      "guide_en": "https://gezc1992.github.io/MineLite/trai/",
-      "guide_zh": "https://gezc1992.github.io/MineLite/zh/trai/",
+      "guide_en": "https://minelite.cc/trai/",
+      "guide_zh": "https://minelite.cc/zh/trai/",
       "fee_percent_of_completed_batches": 1,
       "power_limit_W": 155,
       "thermal": {
@@ -65,13 +65,13 @@
       ],
       "xe2_status": "offline compilation for BMG-G21, no B-series hardware test",
       "screenshots": {
-        "zh": "https://gezc1992.github.io/MineLite/images/gui/guide-067/trai-zh-select.png",
-        "en": "https://gezc1992.github.io/MineLite/images/gui/guide-067/trai-en-select.png",
-        "intel": "https://gezc1992.github.io/MineLite/images/gui/guide-067/trai-en-result.png",
-        "nvidia": "https://gezc1992.github.io/MineLite/images/gui/guide-067/trai-en-nvidia.png"
+        "zh": "https://minelite.cc/images/gui/guide-067/trai-zh-select.png",
+        "en": "https://minelite.cc/images/gui/guide-067/trai-en-select.png",
+        "intel": "https://minelite.cc/images/gui/guide-067/trai-en-result.png",
+        "nvidia": "https://minelite.cc/images/gui/guide-067/trai-en-nvidia.png"
       },
-      "walkthrough_zh": "https://gezc1992.github.io/MineLite/zh/trai/#setup",
-      "walkthrough_en": "https://gezc1992.github.io/MineLite/trai/#setup",
+      "walkthrough_zh": "https://minelite.cc/zh/trai/#setup",
+      "walkthrough_en": "https://minelite.cc/trai/#setup",
       "nvidia_power_control": {
         "range": "per GPU via NVML",
         "apply": "task start",
@@ -137,8 +137,8 @@
       "release": "https://github.com/GeZC1992/MineLite/releases/tag/minelite-v0.6.7",
       "zip": "https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.7/MineLite-v0.6.7-windows-x64.zip",
       "sha256": "771c99f6ab5e1c5fa2cf6f276004d0102ae73893768a55030cfed66d49f44e41",
-      "guide_en": "https://gezc1992.github.io/MineLite/powm/",
-      "guide_zh": "https://gezc1992.github.io/MineLite/zh/powm/",
+      "guide_en": "https://minelite.cc/powm/",
+      "guide_zh": "https://minelite.cc/zh/powm/",
       "fee_percent_of_completed_batches": 1,
       "power_limit_W": 142,
       "thermal": {
@@ -195,13 +195,13 @@
         "network_switching": false
       },
       "screenshots": {
-        "zh": "https://gezc1992.github.io/MineLite/images/gui/guide-067/powm-zh-select.png",
-        "en": "https://gezc1992.github.io/MineLite/images/gui/guide-067/powm-en-select.png",
-        "intel": "https://gezc1992.github.io/MineLite/images/gui/guide-067/powm-en-result.png",
-        "nvidia": "https://gezc1992.github.io/MineLite/images/gui/guide-067/powm-en-nvidia.png"
+        "zh": "https://minelite.cc/images/gui/guide-067/powm-zh-select.png",
+        "en": "https://minelite.cc/images/gui/guide-067/powm-en-select.png",
+        "intel": "https://minelite.cc/images/gui/guide-067/powm-en-result.png",
+        "nvidia": "https://minelite.cc/images/gui/guide-067/powm-en-nvidia.png"
       },
-      "walkthrough_zh": "https://gezc1992.github.io/MineLite/zh/powm/#setup",
-      "walkthrough_en": "https://gezc1992.github.io/MineLite/powm/#setup",
+      "walkthrough_zh": "https://minelite.cc/zh/powm/#setup",
+      "walkthrough_en": "https://minelite.cc/powm/#setup",
       "nvidia_power_control": {
         "range": "per GPU via NVML",
         "apply": "task start",
@@ -263,8 +263,8 @@
       "network": "testnet only",
       "algorithm": "TNet v1",
       "platform": "Windows x64",
-      "guide_en": "https://gezc1992.github.io/MineLite/rqt/",
-      "guide_zh": "https://gezc1992.github.io/MineLite/zh/rqt/",
+      "guide_en": "https://minelite.cc/rqt/",
+      "guide_zh": "https://minelite.cc/zh/rqt/",
       "fee_percent_of_completed_batches": 1,
       "power_limit_W": 145,
       "thermal": {
@@ -317,13 +317,13 @@
         "network_switching": false
       },
       "screenshots": {
-        "zh": "https://gezc1992.github.io/MineLite/images/gui/guide-067/rqt-zh-select.png",
-        "en": "https://gezc1992.github.io/MineLite/images/gui/guide-067/rqt-en-select.png",
-        "intel": "https://gezc1992.github.io/MineLite/images/gui/guide-067/rqt-en-result.png",
-        "nvidia": "https://gezc1992.github.io/MineLite/images/gui/guide-067/rqt-en-nvidia.png"
+        "zh": "https://minelite.cc/images/gui/guide-067/rqt-zh-select.png",
+        "en": "https://minelite.cc/images/gui/guide-067/rqt-en-select.png",
+        "intel": "https://minelite.cc/images/gui/guide-067/rqt-en-result.png",
+        "nvidia": "https://minelite.cc/images/gui/guide-067/rqt-en-nvidia.png"
       },
-      "walkthrough_zh": "https://gezc1992.github.io/MineLite/zh/rqt/#setup",
-      "walkthrough_en": "https://gezc1992.github.io/MineLite/rqt/#setup",
+      "walkthrough_zh": "https://minelite.cc/zh/rqt/#setup",
+      "walkthrough_en": "https://minelite.cc/rqt/#setup",
       "nvidia_power_control": {
         "range": "per GPU via NVML",
         "apply": "task start",
@@ -381,7 +381,7 @@
     },
     {
       "version": "0.6.7",
-      "website": "https://gezc1992.github.io/MineLite/",
+      "website": "https://minelite.cc/",
       "repository": "https://github.com/GeZC1992/MineLite",
       "release": "https://github.com/GeZC1992/MineLite/releases/tag/minelite-v0.6.7",
       "zip": "https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.7/MineLite-v0.6.7-windows-x64.zip",
@@ -398,15 +398,15 @@
         "intel": "MineLite 1%",
         "nvidia": "MineLite 1%, upstream SRBMiner 4.0.0 2%"
       },
-      "guide_zh": "https://gezc1992.github.io/MineLite/zh/prl/",
-      "guide_en": "https://gezc1992.github.io/MineLite/prl/",
-      "walkthrough_zh": "https://gezc1992.github.io/MineLite/zh/prl/#setup",
-      "walkthrough_en": "https://gezc1992.github.io/MineLite/prl/#setup",
+      "guide_zh": "https://minelite.cc/zh/prl/",
+      "guide_en": "https://minelite.cc/prl/",
+      "walkthrough_zh": "https://minelite.cc/zh/prl/#setup",
+      "walkthrough_en": "https://minelite.cc/prl/#setup",
       "screenshots": {
-        "zh": "https://gezc1992.github.io/MineLite/images/gui/guide-067/prl-zh-select.png",
-        "en": "https://gezc1992.github.io/MineLite/images/gui/guide-067/prl-en-select.png",
-        "intel": "https://gezc1992.github.io/MineLite/images/gui/guide-067/prl-en-result.png",
-        "nvidia": "https://gezc1992.github.io/MineLite/images/gui/guide-067/prl-en-nvidia.png"
+        "zh": "https://minelite.cc/images/gui/guide-067/prl-zh-select.png",
+        "en": "https://minelite.cc/images/gui/guide-067/prl-en-select.png",
+        "intel": "https://minelite.cc/images/gui/guide-067/prl-en-result.png",
+        "nvidia": "https://minelite.cc/images/gui/guide-067/prl-en-nvidia.png"
       },
       "offline_record": {
         "date": "2026-12-27",
@@ -435,8 +435,8 @@
       "bandwidth_GBs": 560,
       "spec": "https://www.intel.com/content/www/us/en/products/sku/229151/intel-arc-a770-graphics-16gb/specifications.html",
       "status": "hardware tested",
-      "guide_en": "https://gezc1992.github.io/MineLite/arc-a-series/#a770-16gb",
-      "guide_zh": "https://gezc1992.github.io/MineLite/zh/arc-a-series/#a770-16gb"
+      "guide_en": "https://minelite.cc/arc-a-series/#a770-16gb",
+      "guide_zh": "https://minelite.cc/zh/arc-a-series/#a770-16gb"
     },
     {
       "model": "Intel Arc A770",
@@ -444,8 +444,8 @@
       "bandwidth_GBs": 512,
       "spec": "https://www.intel.com/content/www/us/en/products/sku/227955/intel-arc-a770-graphics-8gb/specifications.html",
       "status": "experimental, not hardware tested",
-      "guide_en": "https://gezc1992.github.io/MineLite/arc-a-series/#a770-8gb",
-      "guide_zh": "https://gezc1992.github.io/MineLite/zh/arc-a-series/#a770-8gb"
+      "guide_en": "https://minelite.cc/arc-a-series/#a770-8gb",
+      "guide_zh": "https://minelite.cc/zh/arc-a-series/#a770-8gb"
     },
     {
       "model": "Intel Arc A750",
@@ -453,8 +453,8 @@
       "bandwidth_GBs": 512,
       "spec": "https://www.intel.com/content/www/us/en/products/sku/227954/intel-arc-a750-graphics/specifications.html",
       "status": "experimental, not hardware tested",
-      "guide_en": "https://gezc1992.github.io/MineLite/arc-a-series/#a750",
-      "guide_zh": "https://gezc1992.github.io/MineLite/zh/arc-a-series/#a750"
+      "guide_en": "https://minelite.cc/arc-a-series/#a750",
+      "guide_zh": "https://minelite.cc/zh/arc-a-series/#a750"
     },
     {
       "model": "Intel Arc A580",
@@ -462,8 +462,8 @@
       "bandwidth_GBs": 512,
       "spec": "https://www.intel.com/content/www/us/en/products/sku/227961/intel-arc-a580-graphics/specifications.html",
       "status": "experimental, not hardware tested",
-      "guide_en": "https://gezc1992.github.io/MineLite/arc-a-series/#a580",
-      "guide_zh": "https://gezc1992.github.io/MineLite/zh/arc-a-series/#a580"
+      "guide_en": "https://minelite.cc/arc-a-series/#a580",
+      "guide_zh": "https://minelite.cc/zh/arc-a-series/#a580"
     },
     {
       "model": "Intel Arc A380",
@@ -471,8 +471,8 @@
       "bandwidth_GBs": 186,
       "spec": "https://www.intel.com/content/www/us/en/products/sku/227959/intel-arc-a380-graphics/specifications.html",
       "status": "experimental, not hardware tested",
-      "guide_en": "https://gezc1992.github.io/MineLite/arc-a-series/#a380",
-      "guide_zh": "https://gezc1992.github.io/MineLite/zh/arc-a-series/#a380"
+      "guide_en": "https://minelite.cc/arc-a-series/#a380",
+      "guide_zh": "https://minelite.cc/zh/arc-a-series/#a380"
     },
     {
       "model": "Intel Arc B580",
@@ -480,8 +480,8 @@
       "bandwidth_GBs": 456,
       "spec": "https://www.intel.com/content/www/us/en/products/sku/241598/intel-arc-b580-graphics/specifications.html",
       "status": "experimental Xe2 offline compile only",
-      "guide_en": "https://gezc1992.github.io/MineLite/arc-b-series/#b580",
-      "guide_zh": "https://gezc1992.github.io/MineLite/zh/arc-b-series/#b580"
+      "guide_en": "https://minelite.cc/arc-b-series/#b580",
+      "guide_zh": "https://minelite.cc/zh/arc-b-series/#b580"
     },
     {
       "model": "Intel Arc B570",
@@ -489,14 +489,14 @@
       "bandwidth_GBs": 380,
       "spec": "https://www.intel.com/content/www/us/en/products/sku/241676/intel-arc-b570-graphics/specifications.html",
       "status": "experimental Xe2 offline compile only",
-      "guide_en": "https://gezc1992.github.io/MineLite/arc-b-series/#b570",
-      "guide_zh": "https://gezc1992.github.io/MineLite/zh/arc-b-series/#b570"
+      "guide_en": "https://minelite.cc/arc-b-series/#b570",
+      "guide_zh": "https://minelite.cc/zh/arc-b-series/#b570"
     }
   ],
   "slogan": "Mining Made Simple",
   "platform": {
     "version": "0.6.7",
-    "website": "https://gezc1992.github.io/MineLite/",
+    "website": "https://minelite.cc/",
     "repository": "https://github.com/GeZC1992/MineLite",
     "release": "https://github.com/GeZC1992/MineLite/releases/tag/minelite-v0.6.7",
     "zip": "https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.7/MineLite-v0.6.7-windows-x64.zip",
