@@ -41,7 +41,7 @@
     if (e.button !== (e.type === 'auxclick' ? 1 : 0)) return;
     const link = e.target.closest('a[href]');
     if (!link || link.hostname !== 'github.com') return;
-    if (!/^\/GeZC1992\/MineLite\/releases\/download\/[^/]+\/MineLite-v[0-9.]+-windows-x64\.zip$/i.test(link.pathname)) return;
+    if (!/^\/GeZC1992\/MineLite\/releases\/download\/[^/]+\/MineLite-(?:Lite-)?v[0-9.]+-windows-x64\.zip$/i.test(link.pathname)) return;
     const guide = page.match(/(?:^|\/)(powm|trai|rqt|prl)\/$/);
     record(guide ? guide[1].toUpperCase() : 'MineLite');
 

@@ -1,6 +1,8 @@
 {
-  "version": "0.6.8",
-  "bytes": 78158915,
-  "sha256": "061f66fb7b66a6d9987475c5f27959569e9e3e7be8433b3549e46a34b431bdc3",
+  "version": "0.6.9",
+  "bytes": 78141809,
+  "sha256": "d6f04917ae3c581d86ad0565a8797b2f0b1f0be7be7795685b20971748a65c4f",
+  "liteBytes": 478563,
+  "liteSha256": "29233f8fbc22b36d421b67200248eadd3b3caf578000a8d1c71705ffab4d49ba",
   "minimumVersion": "0.6.8"
 }
