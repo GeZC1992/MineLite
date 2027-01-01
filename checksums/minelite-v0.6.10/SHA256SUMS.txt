@@ -1,0 +1,6 @@
+d1961cb5b778bf8898de4fbbac98eb2c521c659287210068bf180f6a476fc798  MineLite-v0.6.10-windows-x64.zip
+232e47714249f4d3153b0c8739ecd4b63f2cebcfedbbf5e2840993a7475a9770  MineLite-Lite-v0.6.10-windows-x64.zip
+034dc2c405219a8dd602dfa0f6c4671ebb3e3b8ed0b3413ddd50fe7e07ceff5a  MineLite-engine-POWM-v0.6.10-windows-x64.zip
+f8dda9a915ad573f8ae013062db44fcac1fc2f069ac066a6b192b8b417fa650f  MineLite-engine-PRL-v0.6.10-windows-x64.zip
+a8a78c30092327896c5371518386e7a535206d0812b289dc7fe1f78b2d5e0a62  MineLite-engine-RQT-v0.6.10-windows-x64.zip
+0909d0bc39e720e11fa3ac8ac620a687b143fe19947b1f90d67cc3c243d54230  MineLite-engine-TRAI-v0.6.10-windows-x64.zip

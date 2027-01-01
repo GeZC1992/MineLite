@@ -1,8 +1,8 @@
-# MineLite 0.6.9
+# MineLite 0.6.10
 
 One Windows x64 GPU miner for TRAI, POWM, PRL and the RQT testnet. No automatic mining.
-- [Lite](https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.9/MineLite-Lite-v0.6.9-windows-x64.zip) · SHA-256: 29233f8fbc22b36d421b67200248eadd3b3caf578000a8d1c71705ffab4d49ba
-- [Full download](https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.9/MineLite-v0.6.9-windows-x64.zip) · SHA-256: d6f04917ae3c581d86ad0565a8797b2f0b1f0be7be7795685b20971748a65c4f
+- [Lite](https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.10/MineLite-Lite-v0.6.10-windows-x64.zip) · SHA-256: 232e47714249f4d3153b0c8739ecd4b63f2cebcfedbbf5e2840993a7475a9770
+- [Full download](https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.10/MineLite-v0.6.10-windows-x64.zip) · SHA-256: d1961cb5b778bf8898de4fbbac98eb2c521c659287210068bf180f6a476fc798
 - [Setup and fees](https://github.com/GeZC1992/MineLite#readme)
 - [Website](https://minelite.cc/)
 - [PRL setup](https://minelite.cc/prl/#setup) · [PRL 中文教程](https://minelite.cc/zh/prl/#setup)

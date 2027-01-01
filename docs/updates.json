@@ -1,8 +1,8 @@
 {
-  "version": "0.6.9",
-  "bytes": 78141809,
-  "sha256": "d6f04917ae3c581d86ad0565a8797b2f0b1f0be7be7795685b20971748a65c4f",
-  "liteBytes": 478563,
-  "liteSha256": "29233f8fbc22b36d421b67200248eadd3b3caf578000a8d1c71705ffab4d49ba",
+  "version": "0.6.10",
+  "bytes": 78143014,
+  "sha256": "d1961cb5b778bf8898de4fbbac98eb2c521c659287210068bf180f6a476fc798",
+  "liteBytes": 479768,
+  "liteSha256": "232e47714249f4d3153b0c8739ecd4b63f2cebcfedbbf5e2840993a7475a9770",
   "minimumVersion": "0.6.9"
 }

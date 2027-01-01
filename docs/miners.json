@@ -8,11 +8,11 @@
       "name": "Tenrai",
       "algorithm": "TenQ",
       "platform": "Windows x64",
-      "version": "0.6.9",
+      "version": "0.6.10",
       "repository": "https://github.com/GeZC1992/MineLite",
-      "release": "https://github.com/GeZC1992/MineLite/releases/tag/minelite-v0.6.9",
-      "zip": "https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.9/MineLite-v0.6.9-windows-x64.zip",
-      "sha256": "d6f04917ae3c581d86ad0565a8797b2f0b1f0be7be7795685b20971748a65c4f",
+      "release": "https://github.com/GeZC1992/MineLite/releases/tag/minelite-v0.6.10",
+      "zip": "https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.10/MineLite-v0.6.10-windows-x64.zip",
+      "sha256": "d1961cb5b778bf8898de4fbbac98eb2c521c659287210068bf180f6a476fc798",
       "guide_en": "https://minelite.cc/trai/",
       "guide_zh": "https://minelite.cc/zh/trai/",
       "fee_percent_of_completed_batches": 1,
@@ -132,11 +132,11 @@
       "name": "PowMachina",
       "algorithm": "MachinaHash-G",
       "platform": "Windows x64",
-      "version": "0.6.9",
+      "version": "0.6.10",
       "repository": "https://github.com/GeZC1992/MineLite",
-      "release": "https://github.com/GeZC1992/MineLite/releases/tag/minelite-v0.6.9",
-      "zip": "https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.9/MineLite-v0.6.9-windows-x64.zip",
-      "sha256": "d6f04917ae3c581d86ad0565a8797b2f0b1f0be7be7795685b20971748a65c4f",
+      "release": "https://github.com/GeZC1992/MineLite/releases/tag/minelite-v0.6.10",
+      "zip": "https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.10/MineLite-v0.6.10-windows-x64.zip",
+      "sha256": "d1961cb5b778bf8898de4fbbac98eb2c521c659287210068bf180f6a476fc798",
       "guide_en": "https://minelite.cc/powm/",
       "guide_zh": "https://minelite.cc/zh/powm/",
       "fee_percent_of_completed_batches": 1,
@@ -290,11 +290,11 @@
       },
       "product": "MineLite",
       "executable": "MineLite.exe",
-      "version": "0.6.9",
+      "version": "0.6.10",
       "repository": "https://github.com/GeZC1992/MineLite",
-      "release": "https://github.com/GeZC1992/MineLite/releases/tag/minelite-v0.6.9",
-      "zip": "https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.9/MineLite-v0.6.9-windows-x64.zip",
-      "sha256": "d6f04917ae3c581d86ad0565a8797b2f0b1f0be7be7795685b20971748a65c4f",
+      "release": "https://github.com/GeZC1992/MineLite/releases/tag/minelite-v0.6.10",
+      "zip": "https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.10/MineLite-v0.6.10-windows-x64.zip",
+      "sha256": "d1961cb5b778bf8898de4fbbac98eb2c521c659287210068bf180f6a476fc798",
       "intel_experimental": [
         "A770 8 GB",
         "A750",
@@ -380,34 +380,34 @@
       }
     },
     {
-      "version": "0.6.9",
+      "version": "0.6.10",
       "website": "https://minelite.cc/",
       "repository": "https://github.com/GeZC1992/MineLite",
-      "release": "https://github.com/GeZC1992/MineLite/releases/tag/minelite-v0.6.9",
-      "zip": "https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.9/MineLite-v0.6.9-windows-x64.zip",
-      "sha256": "d6f04917ae3c581d86ad0565a8797b2f0b1f0be7be7795685b20971748a65c4f",
-      "bytes": 78141809,
-      "liteBytes": 478563,
-      "liteSha256": "29233f8fbc22b36d421b67200248eadd3b3caf578000a8d1c71705ffab4d49ba",
-      "liteZip": "https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.9/MineLite-Lite-v0.6.9-windows-x64.zip",
+      "release": "https://github.com/GeZC1992/MineLite/releases/tag/minelite-v0.6.10",
+      "zip": "https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.10/MineLite-v0.6.10-windows-x64.zip",
+      "sha256": "d1961cb5b778bf8898de4fbbac98eb2c521c659287210068bf180f6a476fc798",
+      "bytes": 78143014,
+      "liteBytes": 479768,
+      "liteSha256": "232e47714249f4d3153b0c8739ecd4b63f2cebcfedbbf5e2840993a7475a9770",
+      "liteZip": "https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.10/MineLite-Lite-v0.6.10-windows-x64.zip",
       "engines": {
         "POWM": {
-          "name": "MineLite-engine-POWM-v0.6.9-windows-x64.zip",
+          "name": "MineLite-engine-POWM-v0.6.10-windows-x64.zip",
           "bytes": 12331375,
           "sha256": "034dc2c405219a8dd602dfa0f6c4671ebb3e3b8ed0b3413ddd50fe7e07ceff5a"
         },
         "PRL": {
-          "name": "MineLite-engine-PRL-v0.6.9-windows-x64.zip",
+          "name": "MineLite-engine-PRL-v0.6.10-windows-x64.zip",
           "bytes": 8292949,
           "sha256": "f8dda9a915ad573f8ae013062db44fcac1fc2f069ac066a6b192b8b417fa650f"
         },
         "RQT": {
-          "name": "MineLite-engine-RQT-v0.6.9-windows-x64.zip",
+          "name": "MineLite-engine-RQT-v0.6.10-windows-x64.zip",
           "bytes": 13531774,
           "sha256": "a8a78c30092327896c5371518386e7a535206d0812b289dc7fe1f78b2d5e0a62"
         },
         "TRAI": {
-          "name": "MineLite-engine-TRAI-v0.6.9-windows-x64.zip",
+          "name": "MineLite-engine-TRAI-v0.6.10-windows-x64.zip",
           "bytes": 43854278,
           "sha256": "0909d0bc39e720e11fa3ac8ac620a687b143fe19947b1f90d67cc3c243d54230"
         }
@@ -431,25 +431,34 @@
         "zh": "https://minelite.cc/images/gui/guide-069/prl-zh-select.png",
         "en": "https://minelite.cc/images/gui/guide-069/prl-en-select.png",
         "intel": "https://minelite.cc/images/gui/guide-069/prl-en-result.png",
-        "nvidia": "https://minelite.cc/images/gui/guide-069/prl-en-nvidia.png"
+        "nvidia": "https://minelite.cc/images/gui/guide-0610/prl-en-nvidia.png"
       },
       "offline_record": {
-        "date": "2026-12-28",
-        "version": "0.6.9",
         "devices": {
           "A770": {
             "seconds": 47,
             "rate": "101.9411",
             "unit": "TH/s",
-            "watts": 168
+            "watts": 168,
+            "date": "2026-12-28",
+            "engine": "CPPminer",
+            "version": "0.6.9"
           },
           "4080": {
             "seconds": 47,
-            "rate": "134.6632",
+            "rate": "194.715",
             "unit": "TH/s",
-            "watts": 238
+            "watts": 235,
+            "date": "2027-01-01",
+            "engine": "WildRig NG 1.0.16",
+            "version": "0.6.10",
+            "measurement": "pre-release"
           }
         }
+      },
+      "benchmark_engines": {
+        "nvidia": "WildRig NG 1.0.16",
+        "intel": "CPPminer"
       }
     }
   ],
@@ -520,34 +529,34 @@
   ],
   "slogan": "Mining Made Simple",
   "platform": {
-    "version": "0.6.9",
+    "version": "0.6.10",
     "website": "https://minelite.cc/",
     "repository": "https://github.com/GeZC1992/MineLite",
-    "release": "https://github.com/GeZC1992/MineLite/releases/tag/minelite-v0.6.9",
-    "zip": "https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.9/MineLite-v0.6.9-windows-x64.zip",
-    "sha256": "d6f04917ae3c581d86ad0565a8797b2f0b1f0be7be7795685b20971748a65c4f",
-    "bytes": 78141809,
-    "liteBytes": 478563,
-    "liteSha256": "29233f8fbc22b36d421b67200248eadd3b3caf578000a8d1c71705ffab4d49ba",
-    "liteZip": "https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.9/MineLite-Lite-v0.6.9-windows-x64.zip",
+    "release": "https://github.com/GeZC1992/MineLite/releases/tag/minelite-v0.6.10",
+    "zip": "https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.10/MineLite-v0.6.10-windows-x64.zip",
+    "sha256": "d1961cb5b778bf8898de4fbbac98eb2c521c659287210068bf180f6a476fc798",
+    "bytes": 78143014,
+    "liteBytes": 479768,
+    "liteSha256": "232e47714249f4d3153b0c8739ecd4b63f2cebcfedbbf5e2840993a7475a9770",
+    "liteZip": "https://github.com/GeZC1992/MineLite/releases/download/minelite-v0.6.10/MineLite-Lite-v0.6.10-windows-x64.zip",
     "engines": {
       "POWM": {
-        "name": "MineLite-engine-POWM-v0.6.9-windows-x64.zip",
+        "name": "MineLite-engine-POWM-v0.6.10-windows-x64.zip",
         "bytes": 12331375,
         "sha256": "034dc2c405219a8dd602dfa0f6c4671ebb3e3b8ed0b3413ddd50fe7e07ceff5a"
       },
       "PRL": {
-        "name": "MineLite-engine-PRL-v0.6.9-windows-x64.zip",
+        "name": "MineLite-engine-PRL-v0.6.10-windows-x64.zip",
         "bytes": 8292949,
         "sha256": "f8dda9a915ad573f8ae013062db44fcac1fc2f069ac066a6b192b8b417fa650f"
       },
       "RQT": {
-        "name": "MineLite-engine-RQT-v0.6.9-windows-x64.zip",
+        "name": "MineLite-engine-RQT-v0.6.10-windows-x64.zip",
         "bytes": 13531774,
         "sha256": "a8a78c30092327896c5371518386e7a535206d0812b289dc7fe1f78b2d5e0a62"
       },
       "TRAI": {
-        "name": "MineLite-engine-TRAI-v0.6.9-windows-x64.zip",
+        "name": "MineLite-engine-TRAI-v0.6.10-windows-x64.zip",
         "bytes": 43854278,
         "sha256": "0909d0bc39e720e11fa3ac8ac620a687b143fe19947b1f90d67cc3c243d54230"
       }
